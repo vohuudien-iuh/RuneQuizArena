@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Manifest chính (theo mẫu UnityManifest.xml của Unity 6, Application Entry = GameActivity).
+     Thêm: mở game từ link mời phòng học runemathmage://join/123456 (trang /j/123456 của máy chủ). -->
+<manifest
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application>
+        <activity android:name="com.unity3d.player.UnityPlayerGameActivity"
+                  android:theme="@style/BaseUnityGameActivityTheme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="runemathmage" android:host="join" />
+            </intent-filter>
+            <meta-data android:name="unityplayer.UnityActivity" android:value="true" />
+            <meta-data android:name="android.app.lib_name" android:value="game" />
+        </activity>
+        <!-- Chọn file đề Word / Excel ngay trong game (FilePickerActivity.java): activity trong suốt, tự đóng sau khi chọn -->
+        <activity android:name="com.nhom5.runemathmage.FilePickerActivity"
+                  android:theme="@android:style/Theme.Translucent.NoTitleBar"
+                  android:exported="false"
+                  android:configChanges="orientation|screenSize|keyboardHidden" />
+    </application>
+</manifest>

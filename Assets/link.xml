@@ -1,0 +1,10 @@
+<!-- Giữ lại các loại va chạm mà CreatePrimitive cần (bản đồ dựng bằng code): nếu không, bản Android cắt mất
+     SphereCollider/CapsuleCollider vì không Scene nào dùng tới, và log báo "class doesn't exist". -->
+<linker>
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.SphereCollider" preserve="all"/>
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all"/>
+    <type fullname="UnityEngine.BoxCollider" preserve="all"/>
+    <type fullname="UnityEngine.MeshCollider" preserve="all"/>
+  </assembly>
+</linker>

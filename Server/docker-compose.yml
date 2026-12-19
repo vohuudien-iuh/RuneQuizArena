@@ -1,0 +1,66 @@
+# Chạy máy chủ ở máy:  docker compose up --build
+#   API + tài liệu:  http://localhost:8000/docs
+#   Quản trị:        http://localhost:8000/admin  (tài khoản admin / mật khẩu ADMIN_PASSWORD trong file .env)
+#   Adafruit IO:     điền AIO_USERNAME / AIO_KEY vào file .env cạnh file này (không đưa file .env cho ai)
+# Dữ liệu PostgreSQL nằm trong volume "rune-pg", tắt container không mất.
+services:
+  server:
+    build: .
+    image: rune-math-mage-server
+    container_name: rune-server
+    ports:
+      - "8000:8000"
+    environment:
+      ADMIN_PASSWORD: "${ADMIN_PASSWORD:?Hay dat ADMIN_PASSWORD trong file .env}"
+      # Adafruit IO: tạo file Server/.env (xem .env.example) rồi chạy lại docker compose up -d
+      AIO_USERNAME: "${AIO_USERNAME:-}"
+      AIO_KEY: "${AIO_KEY:-}"
+      TUNNEL_METRICS: http://tunnel:2000
+      # Cơ sở dữ liệu PostgreSQL (dịch vụ "db" bên dưới). Bỏ dòng này → quay về SQLite trong volume rune-data.
+      DATABASE_URL: postgresql://rune:${PG_PASSWORD:-rune}@db:5432/rune
+      # Bản web của game (build WebGL) → link mời phòng mở được game trên máy chưa cài app: /play
+      WEB_DIR: /srv/web
+    volumes:
+      - rune-data:/data
+      - ../Builds/Web/RuneMathMage:/srv/web:ro
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # Mở máy chủ ra Internet qua Cloudflare (không cần tài khoản): điện thoại ở mạng nào cũng vào được.
+  # Địa chỉ https://….trycloudflare.com đổi mỗi lần chạy; máy chủ tự hỏi cloudflared địa chỉ này
+  # (TUNNEL_METRICS) rồi đăng lên Adafruit IO, game tự đọc. Xem địa chỉ: http://localhost:8000/health
+  tunnel:
+    image: cloudflare/cloudflared:2026.11.2
+    container_name: rune-tunnel
+    command: tunnel --no-autoupdate --metrics 0.0.0.0:2000 --url http://server:8000
+    depends_on:
+      - server
+    restart: unless-stopped
+
+  # PostgreSQL 16: nơi lưu tài khoản, phòng học, người chơi. Mở DBeaver (hoặc pgAdmin) nối vào để xem bảng:
+  #   Host localhost · Port 5432 · Database rune · User rune · Password rune (đổi bằng PG_PASSWORD trong .env)
+  # Cổng chỉ mở cho chính máy này (127.0.0.1), máy khác trong mạng không vào được.
+  db:
+    image: postgres:16
+    container_name: rune-db
+    environment:
+      POSTGRES_USER: rune
+      POSTGRES_PASSWORD: "${PG_PASSWORD:-rune}"
+      POSTGRES_DB: rune
+      TZ: Asia/Ho_Chi_Minh
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - rune-pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rune -d rune"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+volumes:
+  rune-data:
+  rune-pg:

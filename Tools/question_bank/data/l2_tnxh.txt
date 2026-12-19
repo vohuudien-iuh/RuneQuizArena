@@ -1,0 +1,78 @@
+# lop=2 mon=tnxh
+## Chủ đề 1: Gia đình
+Gia đình có ba thế hệ gồm những ai? | Ông bà, bố mẹ, con cháu | Chỉ bố mẹ và con | Chỉ hai vợ chồng | Bạn bè cùng lớp
+Bố mẹ của bố em là ai đối với em? | Ông bà nội | Ông bà ngoại | Cô chú | Bác
+Nghề nghiệp của người lớn trong gia đình giúp gì? | Tạo ra thu nhập, phục vụ xã hội | Chỉ để vui chơi | Không có ích gì | Để khoe với hàng xóm
+Đồ dùng nào có thể gây ngộ độc nếu dùng sai? | Thuốc tẩy rửa | Quyển vở | Cái gối | Bút chì
+Để phòng tránh ngộ độc, em cần làm gì? | Không ăn thức ăn ôi thiu, hết hạn | Uống thuốc khi không ốm | Ăn quả lạ trong rừng | Nếm thử hóa chất
+Thức ăn hết hạn sử dụng cần làm gì? | Bỏ đi, không ăn | Ăn ngay | Cho em bé ăn | Cất vào tủ để dành
+Khi thấy người bị ngộ độc, em cần làm gì? | Báo ngay người lớn, gọi 115 | Tự cho uống thuốc | Bỏ đi | Không nói với ai
+Giữ vệ sinh nhà ở giúp gì? | Phòng tránh bệnh tật | Làm nhà bẩn hơn | Không giúp gì | Mất thời gian vô ích
+Việc nào giúp nhà ở sạch sẽ? | Quét nhà, lau bàn, đổ rác | Vứt rác dưới gầm giường | Để bát bẩn qua đêm | Không mở cửa sổ
+Nghề giáo viên làm công việc gì? | Dạy học | Chữa bệnh | Xây nhà | Lái xe
+Nghề bác sĩ làm công việc gì? | Khám chữa bệnh | Trồng lúa | Dạy học | Bán hàng
+Thuốc chữa bệnh cần cất ở đâu? | Nơi cao, xa tầm tay trẻ nhỏ | Trên bàn ăn | Trong hộp đồ chơi | Dưới gầm giường
+## Chủ đề 2: Trường học
+Sự kiện nào thường diễn ra đầu năm học? | Lễ khai giảng | Lễ tổng kết | Tết Nguyên đán | Trung thu
+Ngày Nhà giáo Việt Nam là ngày nào? | 20 tháng 11 | 1 tháng 6 | 2 tháng 9 | 8 tháng 3
+Khi tham gia hoạt động ở trường, em cần chú ý gì? | Giữ an toàn, nghe theo hướng dẫn | Chạy nhảy lung tung | Tự ý ra khỏi trường | Xô đẩy bạn
+Hoạt động nào giúp giữ vệ sinh trường học? | Nhặt rác, tưới cây | Vẽ bậy lên tường | Bẻ cành cây | Khạc nhổ bừa bãi
+Trò chơi nào có thể gây nguy hiểm ở trường? | Trèo lên lan can | Đọc truyện | Chơi cờ vua | Kéo co có thầy cô hướng dẫn
+Em làm gì khi thấy bạn trèo cây cao? | Nhắc bạn xuống và báo thầy cô | Cổ vũ bạn | Trèo theo | Rung cây cho vui
+Ở trường, nhà vệ sinh cần được giữ thế nào? | Sạch sẽ, dội nước sau khi dùng | Không cần dội nước | Vẽ lên tường | Vứt giấy ra sàn
+Tham gia ngày hội đọc sách giúp em điều gì? | Yêu thích đọc sách, mở rộng hiểu biết | Mệt mỏi | Không có ích | Chỉ để nghỉ học
+Khi đi tham quan cùng lớp, em cần làm gì? | Đi theo đoàn, không tự ý tách ra | Tự đi chỗ khác | Trèo lên tượng | Vứt rác ở nơi tham quan
+Lễ tổng kết năm học thường diễn ra vào thời gian nào? | Cuối tháng 5 | Đầu tháng 9 | Tháng 1 | Tháng 11
+Em nên làm gì khi bạn bị ngã ở sân trường? | Đỡ bạn và báo thầy cô | Cười bạn | Bỏ đi | Chụp ảnh trêu bạn
+## Chủ đề 3: Cộng đồng địa phương
+Hàng hóa được mua bán ở đâu? | Chợ, siêu thị, cửa hàng | Trường học | Bệnh viện | Đồn công an
+Khi mua hàng, em cần chú ý điều gì? | Xem hạn sử dụng, chọn hàng cần thiết | Mua thật nhiều thứ không cần | Không cần trả tiền | Chọn hàng hết hạn
+Phương tiện giao thông đường thủy là gì? | Tàu thủy, thuyền | Ô tô | Máy bay | Xe đạp
+Phương tiện giao thông đường hàng không là gì? | Máy bay | Tàu hỏa | Xe buýt | Ca nô
+Biển báo hình tam giác viền đỏ, nền vàng thường báo điều gì? | Nguy hiểm, cần chú ý | Cấm đi | Chỉ dẫn | Nơi đỗ xe
+Khi đi xe đạp, em cần làm gì cho an toàn? | Đi bên phải, đội mũ bảo hiểm | Buông hai tay | Đi hàng ba | Đi vào làn ô tô
+Người bán hàng có vai trò gì? | Bán hàng hóa phục vụ người dân | Chữa bệnh | Dạy học | Giữ trật tự
+Đường sắt dành cho phương tiện nào? | Tàu hỏa | Ô tô | Xe máy | Thuyền
+Khi đi trên thuyền, em cần làm gì? | Mặc áo phao, ngồi ngay ngắn | Đứng lên nhảy nhót | Thò tay xuống nước | Chạy quanh thuyền
+Khi gặp đèn vàng, người tham gia giao thông cần làm gì? | Đi chậm lại, chuẩn bị dừng | Tăng tốc | Rẽ ngay | Dừng giữa đường
+Nghề nào làm ra sản phẩm từ biển? | Ngư dân | Thợ mỏ | Nông dân trồng chè | Thợ may
+Khi đi xe buýt, em cần làm gì? | Xếp hàng, nhường chỗ cho người già, trẻ nhỏ | Chen lấn | Thò đầu ra cửa sổ | Đứng ở cửa lên xuống
+## Chủ đề 4: Thực vật và động vật
+Cây lúa sống ở môi trường nào? | Trên cạn, ruộng nước | Dưới biển sâu | Trên sa mạc | Trên núi tuyết
+Cây sen sống ở đâu? | Dưới nước (ao, hồ) | Trên sa mạc | Trên núi đá khô | Trong nhà kính tối
+Con vật nào sống dưới nước? | Cá chép | Con hổ | Con gà | Con trâu
+Con vật nào vừa sống được dưới nước vừa sống được trên cạn? | Con ếch | Con cá vàng | Con mèo | Con chim sẻ
+Nơi sống của con lạc đà là ở đâu? | Sa mạc | Biển | Rừng mưa nhiệt đới | Bắc Cực
+Gấu trắng sống ở đâu? | Vùng Bắc Cực lạnh giá | Sa mạc nóng | Rừng nhiệt đới | Ao làng
+Việc làm nào bảo vệ môi trường sống của động vật? | Không chặt phá rừng, không săn bắt | Đốt rừng | Xả rác xuống sông | Bắt chim non
+Cây xương rồng có thể sống ở đâu? | Nơi khô hạn | Dưới nước | Bắc Cực | Trong đầm lầy
+Thực vật có ích lợi gì? | Cho bóng mát, thức ăn, không khí trong lành | Gây ô nhiễm | Không có ích | Chỉ gây bụi
+Con vật nào có ích lợi giúp bắt chuột? | Con mèo | Con thỏ | Con gà | Con vịt
+Khi thấy bạn ném đá vào chim, em nên làm gì? | Khuyên bạn dừng lại | Ném cùng bạn | Cổ vũ | Lờ đi
+Loài vật nào sống trên cây? | Con khỉ | Con cá | Con trâu | Con lợn
+## Chủ đề 5: Con người và sức khỏe
+Bộ phận nào giúp ta thở? | Mũi, khí quản, phổi | Dạ dày, ruột | Tim, mạch máu | Thận, bàng quang
+Khi hít vào, lồng ngực thế nào? | Phồng lên | Xẹp xuống | Không thay đổi | Biến mất
+Nên thở bằng mũi vì sao? | Mũi lọc bụi, làm ấm không khí | Thở mũi nhanh hơn | Để miệng nghỉ | Không có lí do
+Cơ quan vận động gồm những gì? | Xương và cơ | Tim và mạch máu | Phổi và mũi | Dạ dày và ruột
+Ngồi học sai tư thế lâu ngày dễ bị gì? | Cong vẹo cột sống | Cao hơn | Khỏe hơn | Mắt sáng hơn
+Cơ quan bài tiết nước tiểu gồm những bộ phận nào? | Thận, ống dẫn nước tiểu, bàng quang, ống đái | Tim, phổi | Dạ dày, gan | Xương, cơ
+Để bảo vệ cơ quan bài tiết nước tiểu, em cần làm gì? | Uống đủ nước, không nhịn tiểu | Nhịn tiểu lâu | Uống ít nước | Ăn thật mặn
+Nơi nào có không khí trong lành, tốt cho hô hấp? | Nơi có nhiều cây xanh | Gần bãi rác | Gần ống khói nhà máy | Đường nhiều khói xe
+Để xương chắc khỏe, em nên làm gì? | Ăn uống đủ chất, vận động hợp lí | Mang cặp quá nặng | Ngồi sai tư thế | Ăn nhiều kẹo
+Khi ra đường có nhiều khói bụi, em nên làm gì? | Đeo khẩu trang | Hít thật sâu | Không cần làm gì | Cởi khẩu trang ra
+Quả tim có nhiệm vụ gì? | Bơm máu đi khắp cơ thể | Tiêu hóa thức ăn | Lọc nước tiểu | Giúp nhìn
+Vì sao không nên mang cặp quá nặng? | Dễ làm cong vẹo cột sống | Để đi nhanh hơn | Để khỏe hơn | Không có hại
+## Chủ đề 6: Trái Đất và bầu trời
+Phương hướng nào là hướng Mặt Trời mọc? | Hướng đông | Hướng tây | Hướng nam | Hướng bắc
+Mặt Trời lặn ở hướng nào? | Hướng tây | Hướng đông | Hướng bắc | Hướng nam
+Có mấy phương hướng chính? | 4 hướng | 2 hướng | 3 hướng | 6 hướng
+Thiên tai nào gây ngập lụt? | Lũ lụt | Động đất nhẹ | Nắng ấm | Gió nhẹ
+Khi có bão, gia đình em cần làm gì? | Chằng chống nhà cửa, ở trong nhà an toàn | Ra biển đánh cá | Đi chơi ngoài trời | Đứng dưới cột điện
+Khi có sấm sét, em không nên làm gì? | Trú dưới gốc cây cao | Ở trong nhà | Tắt các thiết bị điện | Tránh xa cửa sổ
+Mặt Trời có vai trò gì với Trái Đất? | Chiếu sáng, sưởi ấm | Gây ra bóng tối | Làm Trái Đất lạnh đi | Không có vai trò
+Các mùa ở miền Bắc nước ta là gì? | Xuân, hạ, thu, đông | Chỉ có mùa mưa | Chỉ có mùa khô | Chỉ có mùa hè
+Miền Nam nước ta có mấy mùa rõ rệt? | 2 mùa: mùa mưa và mùa khô | 4 mùa | 1 mùa | 3 mùa
+Để phòng tránh nắng nóng, em nên làm gì? | Uống đủ nước, đội mũ khi ra ngoài | Chạy ngoài nắng buổi trưa | Mặc áo dày | Không uống nước
+Bầu trời ban đêm có những gì? | Mặt Trăng, các ngôi sao | Mặt Trời | Cầu vồng | Mây trắng ban ngày
+Khi đứng giơ tay phải về hướng Mặt Trời mọc, trước mặt em là hướng nào? | Hướng bắc | Hướng nam | Hướng tây | Hướng đông

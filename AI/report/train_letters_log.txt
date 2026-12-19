@@ -1,0 +1,20 @@
+[letters] 26 lớp · train 116480 · val 14560 · test 14560 · thiết bị mps
+  epoch  1/16  train loss 1.3543 acc 0.5965 | val loss 0.2853 acc 0.9032
+  epoch  2/16  train loss 0.5040 acc 0.8365 | val loss 0.2577 acc 0.9127
+  epoch  3/16  train loss 0.4179 acc 0.8635 | val loss 0.2367 acc 0.9181
+  epoch  4/16  train loss 0.3529 acc 0.8844 | val loss 0.2378 acc 0.9177
+  epoch  5/16  train loss 0.3147 acc 0.8978 | val loss 0.1772 acc 0.9383
+  epoch  6/16  train loss 0.2910 acc 0.9056 | val loss 0.1864 acc 0.9358
+  epoch  7/16  train loss 0.2758 acc 0.9098 | val loss 0.1746 acc 0.9396
+  epoch  8/16  train loss 0.2592 acc 0.9150 | val loss 0.1659 acc 0.9440
+  epoch  9/16  train loss 0.2454 acc 0.9185 | val loss 0.1563 acc 0.9470
+  epoch 10/16  train loss 0.2370 acc 0.9210 | val loss 0.1540 acc 0.9477
+  epoch 11/16  train loss 0.2246 acc 0.9246 | val loss 0.1538 acc 0.9475
+  epoch 12/16  train loss 0.2148 acc 0.9281 | val loss 0.1484 acc 0.9501
+  epoch 13/16  train loss 0.2023 acc 0.9314 | val loss 0.1458 acc 0.9505
+  epoch 14/16  train loss 0.1964 acc 0.9337 | val loss 0.1432 acc 0.9507
+  epoch 15/16  train loss 0.1917 acc 0.9346 | val loss 0.1433 acc 0.9503
+  epoch 16/16  train loss 0.1886 acc 0.9359 | val loss 0.1432 acc 0.9497
+.../train.py:179: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(export, dummy, onnx_path, input_names=["input"], output_names=["probs"],
+[letters] TEST ACC 94.82% · sai 754/14560 · ONNX lệch 1.49e-06 · 0.273 ms/ảnh

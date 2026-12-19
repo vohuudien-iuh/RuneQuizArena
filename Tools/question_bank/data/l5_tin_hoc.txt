@@ -1,0 +1,67 @@
+# lop=5 mon=tin_hoc
+## Chủ đề A: Máy tính và em
+Máy tính có thể giúp con người trong lĩnh vực nào? | Học tập, y tế, giao thông, giải trí | Chỉ để chơi trò chơi | Chỉ để xem phim | Không giúp được gì
+Robot hút bụi là ví dụ về ứng dụng gì? | Máy tính, tự động hóa trong gia đình | Phần mềm vẽ tranh | Trò chơi điện tử | Trang web
+Thiết bị nào là thiết bị nhập dữ liệu? | Bàn phím, chuột, micro | Màn hình | Loa | Máy in
+Thiết bị nào là thiết bị xuất dữ liệu? | Màn hình, loa, máy in | Bàn phím | Chuột | Micro
+Bộ nhớ dùng để làm gì? | Lưu trữ dữ liệu, chương trình | Hiển thị hình ảnh | Phát âm thanh | Gõ chữ
+Thẻ nhớ USB dùng để làm gì? | Lưu và mang dữ liệu đi | Gõ chữ | Hiển thị hình ảnh | Phát nhạc to hơn
+Máy tính bảng và điện thoại thông minh có phải là máy tính không? | Có | Không | Chỉ máy tính bảng | Chỉ điện thoại
+Vì sao cần tắt máy tính khi không sử dụng? | Tiết kiệm điện, bảo vệ máy | Để máy hỏng | Không cần thiết | Để máy nóng
+Trí tuệ nhân tạo (AI) có thể giúp gì? | Nhận dạng giọng nói, hình ảnh, trả lời câu hỏi | Nấu cơm bằng tay | Thay thế hoàn toàn thầy cô | Không làm được gì
+Khi dùng máy tính, em cần ngồi thế nào? | Lưng thẳng, mắt ngang màn hình | Cúi sát màn hình | Nằm dài | Ngồi vẹo một bên
+## Chủ đề B: Mạng máy tính và Internet
+Thư điện tử (email) dùng để làm gì? | Gửi và nhận thư qua Internet | In tài liệu | Vẽ tranh | Soạn nhạc
+Một địa chỉ thư điện tử luôn có kí hiệu nào? | @ | # | $ | &
+Khi nhận thư điện tử từ người lạ có tệp đính kèm, em nên làm gì? | Không mở, hỏi ý kiến người lớn | Mở ngay | Chuyển cho bạn | Tải về và chạy thử
+Để gửi một bức thư điện tử, cần có gì? | Địa chỉ email người nhận | Số nhà người nhận | Tem thư | Phong bì
+Học trực tuyến là gì? | Học qua Internet | Học ở thư viện | Học ở sân trường | Học bằng sách giấy
+Lợi ích của Internet trong học tập là gì? | Tra cứu tài liệu, học từ xa | Gây mất tập trung | Không có lợi | Làm hỏng mắt ngay
+Tin giả trên mạng là gì? | Thông tin sai sự thật | Tin tức chính thống | Bài giảng của thầy cô | Sách giáo khoa
+Khi gặp thông tin đáng ngờ trên mạng, em nên làm gì? | Kiểm tra lại từ nguồn tin cậy | Chia sẻ ngay | Tin ngay | Bình luận lung tung
+Mạng xã hội cần được sử dụng thế nào? | Có chừng mực, lành mạnh, có sự hướng dẫn | Suốt ngày đêm | Kết bạn với mọi người lạ | Đăng mọi thông tin cá nhân
+Wi-Fi là gì? | Mạng không dây để kết nối Internet | Một loại dây điện | Một phần mềm vẽ | Một trò chơi
+## Chủ đề C: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin
+Để tìm kiếm chính xác một cụm từ trên Google, em đặt cụm từ trong dấu gì? | Dấu ngoặc kép "…" | Dấu ngoặc đơn (…) | Dấu chấm hỏi | Dấu chấm than
+Cây thư mục giúp em điều gì? | Quản lí tệp, thư mục khoa học | Vẽ cây | Tính toán | Phát nhạc
+Phần mở rộng ".docx" cho biết tệp thuộc loại gì? | Văn bản Word | Hình ảnh | Âm thanh | Trình chiếu
+Phần mở rộng ".jpg" cho biết tệp thuộc loại gì? | Hình ảnh | Văn bản | Video | Bảng tính
+Phần mở rộng ".pptx" cho biết tệp thuộc loại gì? | Bài trình chiếu | Hình ảnh | Âm thanh | Văn bản
+Tìm kiếm thông tin bằng hình ảnh là gì? | Dùng một bức ảnh để tìm thông tin liên quan | Vẽ tranh | In ảnh | Xóa ảnh
+Sao lưu dữ liệu giúp gì? | Tránh mất dữ liệu khi máy hỏng | Làm máy chậm | Xóa dữ liệu | Không có ích
+Lưu tệp vào thư mục có tên rõ ràng giúp gì? | Dễ tìm lại sau này | Khó tìm hơn | Tốn bộ nhớ hơn | Không có ích
+Để tìm tệp trong máy tính, em có thể dùng gì? | Ô tìm kiếm (Search) | Thùng rác | Máy in | Loa
+Thông tin tìm được trên mạng cần được làm gì trước khi dùng? | Đánh giá, chọn lọc | Dùng ngay | Chép nguyên văn nhận là của mình | Bỏ qua
+## Chủ đề D: Đạo đức, pháp luật và văn hóa trong môi trường số
+Bắt nạt trên mạng là gì? | Dùng mạng để chê bai, đe dọa, làm tổn thương người khác | Học nhóm trực tuyến | Gửi lời chúc | Chia sẻ bài học
+Khi bị bắt nạt trên mạng, em nên làm gì? | Không trả lời, lưu bằng chứng, báo người lớn | Bắt nạt lại | Giấu kín | Bỏ học
+Mật khẩu mạnh nên có đặc điểm gì? | Có chữ hoa, chữ thường, số, kí tự đặc biệt | Là ngày sinh | Là "123456" | Là tên mình
+Đăng ảnh người khác lên mạng khi chưa được phép là việc làm thế nào? | Sai, xâm phạm quyền riêng tư | Đúng | Vui | Bình thường
+Sử dụng tài khoản của người khác khi chưa được phép là việc làm thế nào? | Sai, vi phạm quy định | Đúng | Thông minh | Bình thường
+Khi trích dẫn thông tin từ Internet vào bài, em cần làm gì? | Ghi rõ nguồn | Nhận là của mình | Không cần ghi | Sửa chút rồi dùng
+Thời gian dùng thiết bị điện tử hợp lí cho học sinh là thế nào? | Có giới hạn, xen kẽ nghỉ ngơi, vận động | Suốt ngày | Cả đêm | Không giới hạn
+Ứng xử văn minh trên mạng là gì? | Lịch sự, tôn trọng, không nói tục | Chửi bới | Chế giễu | Lan truyền tin đồn
+Khi chơi trò chơi trực tuyến, em cần chú ý gì? | Chơi có giới hạn, không nạp tiền khi chưa được phép | Chơi suốt đêm | Lấy thẻ của bố mẹ nạp | Kết bạn với người lạ hẹn gặp
+Vi-rút máy tính là gì? | Chương trình gây hại cho máy tính | Một loại bệnh của người | Một trò chơi | Một bộ phận máy
+## Chủ đề E: Ứng dụng tin học
+Phần mềm soạn thảo cho phép chèn đối tượng nào? | Bảng, hình ảnh, hình vẽ | Chỉ chữ | Chỉ số | Không chèn được gì
+Để chèn bảng vào văn bản, em chọn lệnh nào? | Insert → Table | Home → Bold | File → Save | View → Zoom
+Để định dạng đoạn văn căn đều hai bên, em chọn nút nào? | Justify | Center | Align Left | Bold
+Tạo bài trình chiếu có video giúp gì? | Bài trình bày sinh động, hấp dẫn hơn | Bài nhàm chán hơn | Không có tác dụng | Làm hỏng máy
+Phần mềm bảng tính thường dùng để làm gì? | Tính toán, lập bảng số liệu | Vẽ tranh | Nghe nhạc | Chơi trò chơi
+Thiết kế sản phẩm số (thiệp, áp phích) cần chú ý gì? | Nội dung rõ ràng, bố cục hài hòa | Thật nhiều chữ chen chúc | Màu sắc lộn xộn | Không cần tiêu đề
+Để lưu văn bản với tên khác, em chọn lệnh nào? | Save As | Save | Open | Close
+Tổ hợp phím Ctrl + P dùng để làm gì? | In văn bản | Lưu văn bản | Mở văn bản | Dán văn bản
+Để sao chép định dạng nhanh, em dùng công cụ nào? | Format Painter (chổi định dạng) | Eraser | Zoom | Find
+Khi trình bày bài thuyết trình, em nên làm gì? | Nói rõ ràng, nhìn người nghe | Đọc nguyên văn màn hình, quay lưng | Nói rất nhỏ | Chiếu thật nhanh
+## Chủ đề F: Giải quyết vấn đề với sự trợ giúp của máy tính
+Cấu trúc rẽ nhánh trong Scratch dùng khối lệnh nào? | if … then | repeat | forever | move
+Khối lệnh "forever" có tác dụng gì? | Lặp lại mãi mãi | Lặp 10 lần | Dừng chương trình | Chạy một lần
+Biến (variable) trong lập trình dùng để làm gì? | Lưu trữ giá trị có thể thay đổi | Vẽ nhân vật | Phát nhạc | Đổi phông nền
+Để tạo biến "điểm" trong Scratch, em vào nhóm lệnh nào? | Variables | Motion | Looks | Sound
+Khối lệnh "if touching edge, bounce" làm gì? | Nhân vật bật lại khi chạm mép | Nhân vật biến mất | Nhân vật nói | Nhân vật dừng
+Trong Scratch, để nhân vật hỏi và chờ trả lời, dùng khối lệnh nào? | ask … and wait | say … | think … | play sound
+Thuật toán là gì? | Dãy các bước giải quyết một vấn đề | Một loại máy tính | Một trò chơi | Một bức tranh
+Chương trình bị lỗi, em nên làm gì? | Kiểm tra lại từng bước để tìm và sửa lỗi | Xóa hết | Bỏ cuộc | Tắt máy
+Khối lệnh "wait 1 seconds" có tác dụng gì? | Dừng chờ 1 giây | Di chuyển 1 bước | Lặp 1 lần | Xoay 1 độ
+Để chia một bài toán lớn, em nên làm gì? | Chia thành các việc nhỏ hơn | Làm cùng lúc tất cả | Bỏ qua | Đoán kết quả

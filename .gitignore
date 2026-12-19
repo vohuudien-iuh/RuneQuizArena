@@ -1,0 +1,40 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.utmp/
+*.csproj
+*.sln
+*.slnx
+*.apk
+*.aab
+mono_crash.*
+
+# Bí mật
+.env
+*.keystore
+*.jks
+
+# Python / máy chủ
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+/Server/data/
+/Server/logs/
+
+# Dữ liệu huấn luyện (tạo lại bằng AI/build_dataset.py)
+/AI/data/
+
+# Blender (file xuất tạm)
+/Tools/Blender/out/
+
+# IDE / hệ điều hành
+.vs/
+.vscode/
+.idea/
+.DS_Store

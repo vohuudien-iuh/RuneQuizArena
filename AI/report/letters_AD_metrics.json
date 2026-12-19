@@ -1,0 +1,12 @@
+{
+  "AD_test_samples": 2240,
+  "AD_acc_full26_pct": 96.79,
+  "AD_acc_restricted_pct": 99.73,
+  "AD_restricted_conf_above85_pct": 99.33,
+  "per_letter_recall_full": {
+    "A": 95.54,
+    "B": 97.86,
+    "C": 96.25,
+    "D": 97.5
+  }
+}

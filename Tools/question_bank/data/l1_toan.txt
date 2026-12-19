@@ -1,0 +1,41 @@
+# lop=1 mon=toan
+## Chủ đề 1: Các số từ 0 đến 10
+@gen g1_so_den_10 16
+## Chủ đề 2: Làm quen với một số hình phẳng
+Hình nào có 3 cạnh? | Hình tam giác | Hình vuông | Hình tròn | Hình chữ nhật
+Hình nào KHÔNG có cạnh? | Hình tròn | Hình vuông | Hình tam giác | Hình chữ nhật
+Hình vuông có mấy cạnh? | 4 cạnh | 3 cạnh | 5 cạnh | 2 cạnh
+Mặt đồng hồ treo tường thường có dạng hình gì? | Hình tròn | Hình tam giác | Hình vuông | Hình chữ nhật
+Viên gạch bông lát nền có 4 cạnh bằng nhau thường có dạng hình gì? | Hình vuông | Hình tròn | Hình tam giác | Hình chữ nhật dài
+Cửa ra vào của lớp học thường có dạng hình gì? | Hình chữ nhật | Hình tròn | Hình tam giác | Hình vuông nhỏ
+Lá cờ đuôi nheo thường có dạng hình gì? | Hình tam giác | Hình tròn | Hình vuông | Hình chữ nhật
+Hình chữ nhật có mấy cạnh? | 4 cạnh | 3 cạnh | 6 cạnh | 2 cạnh
+Chiếc bánh quy tròn có dạng hình gì? | Hình tròn | Hình vuông | Hình tam giác | Hình chữ nhật
+Em dùng 3 que tính xếp được hình gì? | Hình tam giác | Hình vuông | Hình chữ nhật | Hình tròn
+Em dùng 4 que tính dài bằng nhau xếp được hình gì? | Hình vuông | Hình tam giác | Hình tròn | Hình chữ nhật dài
+Quyển sách Toán 1 có dạng hình gì? | Hình chữ nhật | Hình tròn | Hình tam giác | Hình vuông nhỏ
+Hình tam giác có mấy cạnh? | 3 cạnh | 4 cạnh | 2 cạnh | 5 cạnh
+Bánh xe đạp có dạng hình gì? | Hình tròn | Hình vuông | Hình tam giác | Hình chữ nhật
+## Chủ đề 3: Phép cộng, phép trừ trong phạm vi 10
+@gen g1_cong_tru_10 18
+## Chủ đề 4: Làm quen với một số hình khối
+Con xúc xắc có dạng khối gì? | Khối lập phương | Khối hộp chữ nhật | Hình vuông | Hình tròn
+Hộp bút có dạng dài, các mặt là hình chữ nhật. Hộp bút có dạng khối gì? | Khối hộp chữ nhật | Khối lập phương | Hình tam giác | Hình tròn
+Khối lập phương có các mặt đều là hình gì? | Hình vuông | Hình tròn | Hình tam giác | Hình chữ nhật dài
+Viên gạch xây nhà có dạng khối gì? | Khối hộp chữ nhật | Khối lập phương | Hình tròn | Hình tam giác
+Hộp quà có các cạnh dài bằng nhau như con xúc xắc là khối gì? | Khối lập phương | Khối hộp chữ nhật | Hình vuông | Hình tròn
+Bao diêm có dạng khối gì? | Khối hộp chữ nhật | Khối lập phương | Hình tròn | Hình tam giác
+Khối Rubik có dạng khối gì? | Khối lập phương | Khối hộp chữ nhật | Hình tròn | Hình tam giác
+Tủ lạnh trong nhà thường có dạng khối gì? | Khối hộp chữ nhật | Khối lập phương | Hình tròn | Hình tam giác
+Khối lập phương có mấy mặt? | 6 mặt | 4 mặt | 3 mặt | 8 mặt
+Hộp sữa tươi loại nhỏ có dạng khối gì? | Khối hộp chữ nhật | Khối lập phương | Hình tròn | Hình tam giác
+Cái thùng các-tông đựng đồ có dạng khối gì? | Khối hộp chữ nhật | Hình tròn | Hình tam giác | Hình vuông
+Khối hộp chữ nhật có mấy mặt? | 6 mặt | 4 mặt | 5 mặt | 8 mặt
+## Chủ đề 6: Các số đến 100
+@gen g1_so_den_100 18
+## Chủ đề 7: Độ dài và đo độ dài
+@gen g1_do_dai 15
+## Chủ đề 8: Phép cộng, phép trừ (không nhớ) trong phạm vi 100
+@gen g1_cong_tru_100 18
+## Chủ đề 9: Thời gian. Giờ và lịch
+@gen g1_thoi_gian 14

@@ -1,0 +1,34 @@
+# lop=3 mon=am_nhac
+## Mạch 1: Hát
+Quốc ca Việt Nam do ai sáng tác? | Văn Cao | Phạm Tuyên | Hoàng Long | Trịnh Công Sơn
+Khi hát Quốc ca, em cần có tư thế thế nào? | Đứng nghiêm trang | Ngồi tùy ý | Vừa hát vừa nhảy | Nói chuyện
+Hát có sắc thái to – nhỏ giúp bài hát thế nào? | Diễn cảm, hay hơn | Khó nghe | Nhàm chán | Không thay đổi
+Lấy hơi khi hát nên lấy ở đâu? | Ở chỗ ngắt câu, cuối câu hát | Giữa một từ | Liên tục mỗi chữ | Không cần lấy hơi
+Hát kết hợp gõ đệm theo nhịp giúp gì? | Giữ nhịp tốt, bài hát sinh động | Hát sai nhịp | Quên lời | Không có ích
+Hát nối tiếp là gì? | Mỗi nhóm hát tiếp một câu, một đoạn | Cả lớp im lặng | Hát một mình cả bài | Hát ngược bài
+Bài hát về quê hương thường thể hiện tình cảm gì? | Yêu mến, tự hào | Ghét bỏ | Sợ hãi | Chán nản
+Khi hát, khẩu hình miệng cần thế nào? | Mở tròn, rõ lời | Ngậm chặt | Méo xệch | Che miệng
+Hát bè là gì? | Các nhóm hát những giai điệu khác nhau cùng lúc hòa vào nhau | Hát một mình | Hát im lặng | Hát sai lời
+Khi tập bài hát mới, bước đầu tiên là gì? | Nghe hát mẫu | Hát to ngay | Bỏ qua lời | Gõ trống thật mạnh
+## Mạch 2: Nghe nhạc và thường thức âm nhạc
+Đàn bầu là nhạc cụ của nước nào? | Việt Nam | Nhật Bản | Pháp | Mỹ
+Đàn t'rưng là nhạc cụ của vùng nào? | Tây Nguyên | Đồng bằng Bắc Bộ | Nam Bộ | Thủ đô
+Nhạc sĩ Mô-da (Mozart) là người nước nào? | Áo | Việt Nam | Trung Quốc | Nhật Bản
+Hành khúc là loại nhạc có tính chất thế nào? | Mạnh mẽ, khỏe khoắn, nhịp đều | Buồn bã | Rất chậm | Lặng lẽ
+Dân ca quan họ là của vùng nào? | Bắc Ninh | Huế | Nam Bộ | Tây Nguyên
+Nhã nhạc cung đình là di sản văn hóa của vùng nào? | Huế | Hà Nội | Cần Thơ | Đà Lạt
+Khi xem biểu diễn âm nhạc, kết thúc tiết mục em nên làm gì? | Vỗ tay cổ vũ | La ó | Bỏ về ngay | Nói chuyện
+Âm sắc giúp ta phân biệt điều gì? | Giọng hát, tiếng của các nhạc cụ khác nhau | Độ cao | Tốc độ | Độ dài
+Nhạc cụ nào có âm thanh vang, rộn ràng trong lễ hội Tây Nguyên? | Cồng chiêng | Sáo trúc | Đàn bầu | Kèn lá
+Âm nhạc có vai trò gì trong cuộc sống? | Làm cuộc sống vui tươi, phong phú | Không có vai trò | Gây ồn ào | Làm buồn chán
+## Mạch 3: Đọc nhạc và nhạc cụ
+Nốt trắng có trường độ bằng mấy nốt đen? | 2 nốt đen | 1 nốt đen | 3 nốt đen | 4 nốt đen
+Nốt đen có trường độ dài bằng mấy nốt móc đơn? | 2 nốt móc đơn | 1 nốt móc đơn | 4 nốt móc đơn | 3 nốt móc đơn
+Dấu lặng dùng để làm gì? | Ngừng không phát ra âm thanh | Kéo dài âm thanh | Hát to hơn | Hát nhanh hơn
+Nhịp 2/4 có mấy phách trong một ô nhịp? | 2 phách | 3 phách | 4 phách | 1 phách
+Nốt nhạc nằm trên dòng kẻ thứ nhất của khuông (khóa Son) là nốt gì? | Mi | Đô | Son | La
+Nốt Đô (khóa Son) nằm ở đâu? | Dòng kẻ phụ dưới khuông nhạc | Dòng 3 | Dòng 5 | Khe thứ 2
+Sáo recorder là nhạc cụ thuộc nhóm nào? | Nhạc cụ thổi | Nhạc cụ gõ | Nhạc cụ dây | Nhạc cụ điện tử
+Khi chơi recorder, bấm kín lỗ bằng bộ phận nào? | Đầu ngón tay | Móng tay | Lòng bàn tay | Khuỷu tay
+Vạch nhịp dùng để làm gì? | Chia các ô nhịp | Kết thúc bài | Đánh dấu nốt cao | Trang trí
+Vạch kép kết thúc đặt ở đâu? | Cuối bài nhạc | Đầu bài | Giữa mỗi ô nhịp | Trước khóa Son

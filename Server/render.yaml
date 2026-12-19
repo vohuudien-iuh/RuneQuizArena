@@ -1,0 +1,22 @@
+# Render Blueprint: New → Blueprint → chọn repo chứa thư mục Server/ này.
+# 1 web service miễn phí chạy Dockerfile. Dữ liệu nằm ở Postgres miễn phí của Neon (không hết hạn như Postgres
+# miễn phí của Render). Các giá trị bí mật (sync: false) điền tay trên Render lúc tạo, không ghi vào repo.
+# Render tự đặt RENDER_EXTERNAL_URL → máy chủ đăng địa chỉ đó lên feed Adafruit "rune-server-url", game tự tìm thấy.
+services:
+  - type: web
+    name: runemathmage
+    runtime: docker
+    rootDir: Server
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL        # chuỗi kết nối Neon: postgresql://...neon.tech/...?sslmode=require
+        sync: false
+      - key: AIO_USERNAME
+        sync: false
+      - key: AIO_KEY
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false

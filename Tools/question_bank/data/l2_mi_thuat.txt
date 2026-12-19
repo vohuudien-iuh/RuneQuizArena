@@ -1,0 +1,34 @@
+# lop=2 mon=mi_thuat
+## Mạch 1: Chấm, nét, hình, khối
+Nét to và nét nhỏ khác nhau thế nào? | Độ dày của nét | Màu sắc | Mùi | Âm thanh
+Hình vẽ bằng nét gấp khúc khép kín có thể là gì? | Hình tam giác, ngôi sao | Hình tròn | Hình bầu dục | Giọt nước
+Khối lập phương có các mặt là hình gì? | Hình vuông | Hình tròn | Hình tam giác | Hình bầu dục
+Khi nặn con vật, em nên làm gì trước? | Nặn các khối lớn (thân, đầu) | Nặn mắt trước | Nặn lông trước | Không cần thứ tự
+Đường nét trong tranh giúp diễn tả điều gì? | Hình dáng sự vật | Mùi hương | Âm thanh | Nhiệt độ
+Nét mảnh thường diễn tả điều gì? | Sự nhẹ nhàng, mềm mại | Sự nặng nề | Sự to lớn | Sự tối tăm
+Khối trụ có dạng giống vật nào? | Lon nước | Quả bóng | Hộp phấn vuông | Quyển sách
+Hình nào có 4 cạnh bằng nhau và 4 góc vuông? | Hình vuông | Hình chữ nhật dài | Hình tam giác | Hình tròn
+Khi vẽ ngôi nhà, hình tam giác thường dùng cho phần nào? | Mái nhà | Cửa sổ tròn | Bánh xe | Mặt trời
+Vật liệu nào dùng để tạo hình khối? | Đất nặn, giấy bìa | Mực nước | Bút chì | Phấn viết
+## Mạch 2: Màu sắc
+Trộn màu đỏ và màu vàng được màu gì? | Màu cam | Màu tím | Màu xanh lá | Màu nâu
+Trộn màu vàng và màu lam được màu gì? | Màu xanh lá cây | Màu cam | Màu tím | Màu hồng
+Trộn màu đỏ và màu lam được màu gì? | Màu tím | Màu cam | Màu xanh lá | Màu vàng
+Màu đậm và màu nhạt giúp bức tranh thế nào? | Có chiều sâu, rõ ràng hơn | Lộn xộn | Mờ nhạt | Xấu đi
+Thêm màu trắng vào màu đỏ được màu gì? | Hồng | Đen | Nâu | Cam
+Màu cam, màu xanh lá, màu tím là các màu gì? | Màu thứ cấp | Màu cơ bản | Màu trung tính | Màu kim loại
+Màu vẽ tranh về mùa thu thường là màu gì? | Vàng, cam, nâu | Xanh lam lạnh | Trắng tinh | Đen tuyền
+Khi dùng màu nước, em cần chuẩn bị gì? | Bút lông, cốc nước, khăn lau | Búa | Kéo | Dao
+Màu sắc trong tranh thể hiện điều gì? | Cảm xúc của người vẽ | Số lượng | Kích thước thật | Cân nặng
+Màu nào gợi cảm giác mát mẻ? | Xanh lam | Đỏ | Cam | Vàng chói
+## Mạch 3: Mĩ thuật ứng dụng và di sản
+Tranh dân gian Đông Hồ thuộc tỉnh nào? | Bắc Ninh | Huế | Cần Thơ | Đà Nẵng
+Đồ chơi Trung thu truyền thống là gì? | Đèn ông sao, đầu lân | Robot | Ô tô điều khiển | Máy bay mô hình
+Thiết kế thời khóa biểu trang trí đẹp giúp gì? | Dễ nhìn, thích học hơn | Khó đọc | Rối mắt | Không có ích
+Em có thể làm khung ảnh từ vật liệu gì? | Bìa cứng, que kem | Thủy tinh vỡ | Kim loại sắc | Đinh nhọn
+Hoa văn trên trống đồng thể hiện điều gì? | Văn hóa, đời sống người Việt cổ | Đồ chơi hiện đại | Truyện tranh | Quảng cáo
+Sản phẩm thủ công từ lá cây có thể là gì? | Con trâu lá, chong chóng lá | Ti vi | Máy tính | Xe máy
+Khi làm sản phẩm nhóm, em cần làm gì? | Phối hợp, chia việc với bạn | Làm một mình, không cho bạn tham gia | Tranh giành | Phá sản phẩm bạn
+Áp phích, thiệp mời là sản phẩm mĩ thuật gì? | Mĩ thuật ứng dụng | Điêu khắc | Kiến trúc | Âm nhạc
+Bức tranh chân dung vẽ về ai? | Con người (khuôn mặt, dáng người) | Phong cảnh | Con vật | Đồ vật
+Tranh phong cảnh thường vẽ gì? | Cảnh thiên nhiên, làng quê, phố phường | Khuôn mặt người | Một đồ vật nhỏ | Chữ viết

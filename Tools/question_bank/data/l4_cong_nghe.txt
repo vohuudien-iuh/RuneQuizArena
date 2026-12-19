@@ -1,0 +1,33 @@
+# lop=4 mon=cong_nghe
+## Chủ đề 1: Công nghệ và đời sống
+Hoa và cây cảnh có lợi ích gì? | Trang trí, làm đẹp, làm không khí trong lành | Gây ô nhiễm | Không có ích | Chỉ để ăn
+Loài hoa nào thường được trồng làm cảnh? | Hoa hồng | Hoa lúa | Hoa ngô | Hoa khoai
+Cây cảnh nào có thể trồng trong chậu nhỏ trên bàn học? | Cây sen đá | Cây dừa | Cây bàng | Cây phượng
+Giá thể trồng cây là gì? | Vật liệu thay đất giúp cây đứng vững, giữ ẩm | Chậu cây | Nước tưới | Phân bón hóa học
+Vật liệu nào thường dùng làm giá thể? | Xơ dừa, trấu hun | Sỏi sắc nhọn | Nhựa vụn | Kim loại
+Chậu trồng cây cần có lỗ ở đáy để làm gì? | Thoát nước thừa | Trang trí | Để cây mọc qua | Không có tác dụng
+Cách tưới nước cho cây trong chậu đúng là gì? | Tưới vừa đủ ẩm, tưới vào gốc | Tưới thật nhiều cho ngập | Không bao giờ tưới | Tưới nước nóng
+Cây cần đặt ở nơi thế nào? | Có ánh sáng phù hợp, thoáng khí | Trong tủ kín | Dưới gầm giường tối | Cạnh bếp lửa
+Khi trồng cây con vào chậu, việc đầu tiên là gì? | Chuẩn bị chậu, giá thể | Tưới phân | Cắt hết lá | Đặt cây vào tủ lạnh
+Hoa đào thường nở vào dịp nào ở miền Bắc? | Tết Nguyên đán | Trung thu | Hè | Giữa mùa thu
+Hoa mai vàng thường được trưng vào dịp Tết ở miền nào? | Miền Nam | Miền Bắc | Tây Bắc | Nước ngoài
+Khi bón phân cho cây cảnh, em cần chú ý gì? | Bón đúng lượng, có người lớn hướng dẫn | Bón thật nhiều | Nếm thử phân | Bón khi tay có vết thương hở
+Vì sao không nên đặt cây cảnh trong phòng ngủ kín cửa ban đêm quá nhiều? | Ban đêm cây hô hấp lấy khí ô-xi | Cây sẽ hát | Cây làm nóng phòng | Cây gây tiếng ồn
+Lá cây vàng úa, rũ xuống có thể do đâu? | Thiếu nước hoặc thừa nước, thiếu ánh sáng | Cây quá khỏe | Được chăm quá tốt | Không có lí do
+Sau khi chăm sóc cây xong, em cần làm gì? | Rửa tay sạch, cất dụng cụ | Để dụng cụ bừa bãi | Không rửa tay | Ăn ngay
+## Chủ đề 2: Thủ công kĩ thuật
+Bộ lắp ghép mô hình kĩ thuật gồm những gì? | Các tấm, thanh, ốc vít, cờ lê, tua vít | Bút màu, giấy | Kéo, hồ dán | Nồi, chảo
+Dụng cụ dùng để vặn ốc trong bộ lắp ghép là gì? | Cờ lê và tua vít | Kéo | Thước kẻ | Bút chì
+Trước khi lắp ghép mô hình, em cần làm gì? | Quan sát hình mẫu, chọn đủ chi tiết | Lắp bừa | Vứt bỏ hướng dẫn | Làm mất ốc vít
+Lắp ốc vít cần chú ý gì? | Vặn vừa chặt, đúng chiều | Vặn thật lỏng | Vặn ngược chiều | Đập búa vào ốc
+Sau khi lắp xong mô hình, em cần làm gì? | Kiểm tra sản phẩm, tháo và cất gọn khi xong | Vứt chi tiết ra sàn | Làm mất chi tiết | Bẻ gãy chi tiết
+Mô hình cái đu lắp ghép gồm những phần chính nào? | Giá đỡ, ghế đu, trục quay | Bánh xe, động cơ | Cánh quạt, động cơ | Mái nhà, cửa sổ
+Mô hình rô-bốt lắp ghép giúp em điều gì? | Khéo tay, sáng tạo, hiểu kĩ thuật | Không có ích | Gây nguy hiểm | Lãng phí
+Đồ chơi dân gian nào làm từ giấy? | Chong chóng | Diều sáo tre to | Con quay gỗ | Đèn kéo quân bằng sắt
+Diều thường được làm từ vật liệu gì? | Tre, giấy, dây | Sắt, thép | Kính | Gạch
+Khi thả diều, em cần chú ý gì? | Thả ở nơi rộng, xa đường dây điện | Thả gần cột điện | Thả trên mái nhà | Thả giữa đường
+Đồ chơi dân gian có ý nghĩa gì? | Giữ gìn nét đẹp văn hóa truyền thống | Không có ý nghĩa | Chỉ để bán | Gây nguy hiểm
+Khi dùng dao nhỏ để làm đồ chơi, em cần làm gì? | Có người lớn hướng dẫn, cẩn thận | Tự dùng tùy ý | Nghịch dao với bạn | Chĩa dao vào người khác
+Chi tiết nhỏ trong bộ lắp ghép cần cất thế nào? | Cất vào hộp đúng ngăn | Để lung tung | Cho em bé ngậm | Vứt đi
+Đèn ông sao là đồ chơi truyền thống dịp nào? | Tết Trung thu | Tết Nguyên đán | Ngày khai giảng | Giáng sinh
+Để chong chóng quay, cần có gì? | Gió | Nước | Lửa | Điện

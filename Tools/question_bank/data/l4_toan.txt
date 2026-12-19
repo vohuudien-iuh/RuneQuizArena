@@ -1,0 +1,23 @@
+# lop=4 mon=toan
+## Chủ đề 1: Ôn tập và bổ sung
+@gen g4_on_tap 16
+## Chủ đề 2: Góc và đơn vị đo góc
+@gen g4_goc 16
+## Chủ đề 3: Số có nhiều chữ số
+@gen g4_so_nhieu_chu_so 16
+## Chủ đề 4: Một số đơn vị đo đại lượng
+@gen g4_don_vi_do 16
+## Chủ đề 5: Phép cộng và phép trừ
+@gen g4_cong_tru 16
+## Chủ đề 6: Đường thẳng vuông góc. Đường thẳng song song
+@gen g4_vuong_goc 15
+## Chủ đề 8: Phép nhân và phép chia
+@gen g4_nhan_chia 16
+## Chủ đề 9: Làm quen với yếu tố thống kê, xác suất
+@gen g4_thong_ke 15
+## Chủ đề 10: Phân số
+@gen g4_phan_so 16
+## Chủ đề 11: Phép cộng, phép trừ phân số
+@gen g4_cong_tru_ps 16
+## Chủ đề 12: Phép nhân, phép chia phân số
+@gen g4_nhan_chia_ps 16

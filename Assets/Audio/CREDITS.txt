@@ -1,0 +1,21 @@
+ÂM THANH SỬ DỤNG TRONG GAME — Rune & Math Mage (Nhóm 5)
+Tất cả miễn phí, giấy phép Creative Commons Attribution 4.0 (CC-BY 4.0): được dùng, chỉnh sửa, kể cả thương mại, chỉ cần ghi công tác giả.
+
+1) "8 RPG Battle Magic SFX (free samples)" — tác giả: leohpaz
+   Nguồn: https://opengameart.org/content/8-magic-attacks
+   File gốc: 8_rpg_battle_magic_sfx_free_samples.zip (4,2 MB)
+   Giấy phép: CC-BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+   Dùng: charge.wav (45_Charge_05), thunder.wav (18_Thunder_02), ice_shatter.wav (13_Ice_explosion_01),
+         fire_explosion.wav (04_Fire_explosion_04_medium), wind.wav (25_Wind_01), earth_slam.wav (30_Earth_02),
+         water.wav (22_Water_02)
+
+2) "Fantasy SFX Pack Vol 1" — tác giả: JC Sounds (@xjcsounds)
+   Nguồn: https://opengameart.org/content/jc-sounds-fantasy-sfx-pack-vol-1
+   File gốc: fantasy_sfx_pack_vol_1.7z (4,7 MB)
+   Giấy phép: CC-BY 4.0 — "Credit: JC Sounds"
+   Dùng: elec_buildup/elec_hit1-3/elec_loop (Electric Spell), fire_buildup/fire_launch/fire_impact/fire_loop (Fireball),
+         ice_buildup/ice_grow/ice_impact1-2/ice_loop (Ice Spell / Ice Shard), heal.wav, holy.wav (Healing Chime 01/02),
+         shield.wav (Magic Shield Activation 01), whoosh_in/whoosh_out (Teleport In/Out),
+         drain_start/drain_end (Mana Drain), hit_heavy (Heavy Sword Hit Metal 01), swing (Heavy Sword Swing 01)
+
+Các file chỉ được đổi tên cho gọn, không chỉnh sửa nội dung.

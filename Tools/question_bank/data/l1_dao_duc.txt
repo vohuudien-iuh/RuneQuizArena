@@ -1,0 +1,89 @@
+# lop=1 mon=dao_duc
+## Chủ đề 1: Tự chăm sóc bản thân
+Em cần giữ đôi tay sạch sẽ bằng cách nào? | Rửa tay bằng xà phòng | Chùi tay vào áo | Chỉ lau bằng giấy | Không cần rửa
+Khi nào em cần rửa tay? | Trước khi ăn, sau khi đi vệ sinh | Chỉ khi tay dính bùn | Một tuần một lần | Không bao giờ
+Em nên tắm gội như thế nào? | Thường xuyên, sạch sẽ | Một tháng một lần | Chỉ khi đi chơi | Không cần tắm
+Răng miệng sạch giúp em điều gì? | Răng chắc khỏe, không bị sâu | Răng đen hơn | Hôi miệng | Không có ích
+Quần áo sạch sẽ, gọn gàng giúp em thế nào? | Khỏe mạnh, tự tin | Bị ốm | Bị bạn chê | Không có ích
+Sau khi chơi, quần áo bẩn, em nên làm gì? | Thay quần áo sạch | Mặc tiếp đi ngủ | Giấu đi | Mặc tiếp hôm sau
+Bạn Nam để móng tay dài và bẩn. Em khuyên bạn thế nào? | Cắt móng tay ngắn, giữ sạch | Để móng dài hơn | Cắn móng tay | Mặc kệ bạn
+Em cần làm gì khi ra ngoài trời nắng? | Đội mũ nón | Đi đầu trần | Mặc áo len | Chạy ngoài nắng
+Ăn uống thế nào là đúng cách? | Ăn đủ bữa, đủ chất, không ăn quá no | Ăn nhiều kẹo | Bỏ bữa sáng | Chỉ ăn đồ chiên
+Ngủ đủ giấc giúp em điều gì? | Khỏe mạnh, học tập tốt | Mệt mỏi | Quên bài | Hay ốm
+## Chủ đề 2: Yêu thương gia đình
+Việc làm nào thể hiện em yêu thương gia đình? | Lễ phép, vâng lời ông bà, bố mẹ | Cãi lại bố mẹ | Đòi quà vô lí | Không chào hỏi
+Khi ông bà ốm, em nên làm gì? | Hỏi thăm, lấy nước cho ông bà | Chạy đi chơi | Làm ồn | Không quan tâm
+Khi được bố mẹ mua quà, em nói gì? | Con cảm ơn bố mẹ ạ! | Sao ít thế! | Con không thích! | Không nói gì
+Em làm gì khi anh chị em có chuyện buồn? | An ủi, động viên | Trêu chọc | Cười nhạo | Mách bố mẹ cho bị mắng
+Trước khi đi học, em nên làm gì? | Chào bố mẹ, ông bà | Đi luôn không nói | Đòi tiền | Giận dỗi
+Em có thể giúp bố mẹ việc gì? | Nhặt rau, lau bàn | Sửa xe máy | Nấu cơm bằng bếp ga | Trèo lên cao lau đèn
+Khi có quà ngon, em nên làm gì? | Mời ông bà, bố mẹ cùng ăn | Ăn một mình | Giấu đi | Ăn hết rồi mới nói
+Em bé đang ngủ, em nên làm gì? | Đi nhẹ, nói khẽ | Bật nhạc to | Chạy nhảy | La hét
+Câu nào thể hiện tình yêu thương gia đình? | Con yêu bố mẹ nhiều lắm! | Con ghét về nhà! | Mặc kệ con! | Con không cần ai!
+Ông bà kể chuyện, em nên làm gì? | Chăm chú lắng nghe | Bỏ đi chơi | Nói chen ngang | Xem điện thoại
+## Chủ đề 3: Quan tâm, chăm sóc người thân trong gia đình
+Khi mẹ đi làm về mệt, em nên làm gì? | Lấy nước mời mẹ, hỏi thăm mẹ | Đòi mẹ chơi cùng ngay | Làm ồn | Đòi quà
+Ngày sinh nhật của bố, em có thể làm gì? | Làm thiếp chúc mừng tặng bố | Quên luôn | Đòi quà cho mình | Đi chơi một mình
+Em làm gì khi thấy bà xách đồ nặng? | Giúp bà xách đồ | Đứng xem | Chạy đi | Cười bà
+Việc nào thể hiện sự quan tâm đến em nhỏ? | Trông em, chơi cùng em | Giành đồ chơi của em | Bắt nạt em | Làm em khóc
+Khi ông bị đau lưng, em có thể làm gì? | Đấm lưng cho ông | Nhảy lên lưng ông | Không quan tâm | Chạy ra ngoài
+Em quan tâm người thân để làm gì? | Để mọi người vui vẻ, hạnh phúc | Để được cho tiền | Để khoe với bạn | Không để làm gì
+Khi bố mẹ bận, em nên làm gì? | Tự làm việc của mình, không làm phiền | Đòi đi chơi | Khóc lóc | Làm vỡ đồ
+Khi người thân ở xa, em có thể làm gì? | Gọi điện hỏi thăm | Không liên lạc | Quên luôn | Giận dỗi
+Bạn Lan rót nước mời ông. Bạn ấy là người thế nào? | Biết quan tâm người thân | Lười biếng | Ích kỉ | Vô lễ
+Khi chị bị ốm, em nên làm gì? | Hỏi thăm, giúp chị lấy thuốc theo lời người lớn | Làm ồn bên cạnh | Trêu chị | Không quan tâm
+## Chủ đề 4: Thật thà
+Thật thà là gì? | Nói đúng sự thật, không gian dối | Nói dối để được khen | Giấu lỗi | Đổ lỗi cho bạn
+Khi nhặt được đồ của bạn, em nên làm gì? | Trả lại cho bạn | Giữ lấy dùng | Vứt đi | Giấu đi
+Khi làm vỡ cốc, em nên làm gì? | Nhận lỗi với bố mẹ | Giấu mảnh vỡ | Đổ lỗi cho em | Nói con mèo làm
+Bạn Hà nhận lỗi khi làm rách sách của bạn. Hà là người thế nào? | Thật thà | Gian dối | Nhút nhát | Kiêu căng
+Người thật thà được mọi người thế nào? | Tin tưởng, quý mến | Ghét bỏ | Xa lánh | Chê cười
+Khi được cô hỏi đã làm bài tập chưa mà em chưa làm, em nên trả lời thế nào? | Thưa cô, em chưa làm ạ | Em làm rồi nhưng để quên | Bạn lấy vở của em | Không trả lời
+Mượn đồ của bạn xong, em nên làm gì? | Trả lại đúng hẹn | Giữ luôn | Làm mất rồi im lặng | Cho người khác
+Câu chuyện "Cậu bé chăn cừu" khuyên em điều gì? | Không nói dối | Nên chăn cừu | Nên chạy nhanh | Nên ở một mình
+Em thấy bạn lấy bút của người khác. Em nên làm gì? | Khuyên bạn trả lại | Lấy cùng bạn | Mặc kệ | Cổ vũ bạn
+Từ nào trái nghĩa với "thật thà"? | gian dối | trung thực | ngay thẳng | thành thật
+## Chủ đề 5: Sinh hoạt nền nếp
+Sinh hoạt nền nếp là gì? | Làm việc, nghỉ ngơi đúng giờ, gọn gàng | Thích gì làm nấy | Ngủ dậy muộn | Để đồ bừa bãi
+Buổi sáng, em nên làm gì sau khi thức dậy? | Gấp chăn, đánh răng, rửa mặt | Nằm xem ti vi | Ngủ tiếp | Chơi điện tử
+Sau khi học bài xong, em cần làm gì? | Xếp sách vở gọn gàng vào cặp | Để sách vở trên sàn | Vứt bút lung tung | Không cần dọn
+Đi học đúng giờ giúp em điều gì? | Không bị muộn, học tập tốt | Bị cô phạt | Mệt mỏi | Không có lợi
+Em nên đi ngủ lúc nào là hợp lí? | Khoảng 9 giờ tối | 12 giờ đêm | 2 giờ sáng | Khi nào buồn ngủ
+Đồ chơi sau khi chơi xong cần làm gì? | Cất vào đúng chỗ | Để khắp nhà | Ném vào gầm giường | Bỏ ngoài sân
+Thời gian biểu giúp em điều gì? | Làm việc đúng giờ, có kế hoạch | Không có tác dụng | Chỉ để trang trí | Làm em mệt
+Bạn Minh để giày dép bừa bãi. Em khuyên bạn thế nào? | Để giày dép ngay ngắn đúng chỗ | Ném giày đi | Để ở giữa nhà | Không cần để ý
+Ăn cơm đúng bữa giúp em điều gì? | Khỏe mạnh | Ốm yếu | Mệt mỏi | Không có lợi
+Góc học tập của em cần như thế nào? | Gọn gàng, sạch sẽ, đủ ánh sáng | Bừa bộn | Tối tăm | Đầy đồ chơi
+## Chủ đề 6: Tự giác làm việc của mình
+Tự giác làm việc của mình là gì? | Tự làm việc của mình mà không cần nhắc | Chờ người khác làm hộ | Nhờ bố mẹ làm hết | Không làm gì
+Việc nào em có thể tự làm? | Tự mặc quần áo, chuẩn bị sách vở | Lái xe | Nấu cỗ | Sửa điện
+Bạn Lan tự soạn sách vở trước khi đi học. Lan là người thế nào? | Tự giác | Lười biếng | Ỷ lại | Vô tâm
+Khi có bài tập về nhà, em nên làm gì? | Tự giác làm bài | Nhờ bố mẹ làm hộ | Chép bài của bạn | Bỏ không làm
+Tự giác làm việc của mình giúp em thế nào? | Tự lập, được mọi người yêu quý | Bị chê | Mệt mỏi | Không có ích
+Sáng dậy, việc nào em tự làm được? | Gấp chăn màn | Đi chợ | Nấu ăn bằng bếp ga | Lái xe đưa em đi học
+Bạn Nam luôn đợi mẹ nhắc mới làm bài. Em khuyên bạn thế nào? | Nên tự giác làm bài | Cứ chờ mẹ nhắc | Không làm cũng được | Bỏ học đi chơi
+Khi ăn xong, em có thể tự làm gì? | Dọn bát của mình | Bỏ đi luôn | Để bát trên bàn | Nhờ người khác dọn
+Cất dọn đồ chơi sau khi chơi là việc của ai? | Của chính em | Của mẹ | Của bà | Của người giúp việc
+Từ nào trái nghĩa với "tự giác"? | ỷ lại | chủ động | tự lập | chăm chỉ
+## Chủ đề 7: Thực hiện nội quy trường, lớp
+Nội quy trường lớp giúp gì cho học sinh? | Học tập, vui chơi an toàn, nền nếp | Gò bó, không có ích | Làm học sinh sợ | Không có tác dụng
+Khi vào lớp, em cần làm gì? | Ngồi ngay ngắn, trật tự | Chạy nhảy | Nói chuyện riêng | Ăn quà
+Muốn phát biểu trong giờ học, em làm gì? | Giơ tay xin phép | Nói to luôn | Đứng dậy hét | Ném giấy
+Em mặc đồng phục đến trường để làm gì? | Thực hiện nội quy, gọn gàng | Để khoe | Để bị bẩn | Không cần mặc
+Đi học muộn có vi phạm nội quy không? | Có | Không | Chỉ vi phạm khi trời mưa | Chỉ khi cô biết
+Giờ ra chơi, em chơi thế nào là đúng nội quy? | Chơi trò an toàn, đúng nơi quy định | Trèo tường | Ra cổng trường | Đánh nhau
+Em thấy bạn vẽ lên bàn. Em nên làm gì? | Nhắc bạn không vẽ lên bàn | Vẽ cùng bạn | Mặc kệ | Cổ vũ bạn
+Xếp hàng ra vào lớp thể hiện điều gì? | Trật tự, nền nếp | Mất thời gian | Không cần thiết | Bắt buộc vô lí
+Khi cô giáo đang giảng bài, em cần làm gì? | Chú ý lắng nghe | Nói chuyện riêng | Ngủ gật | Chơi đồ chơi
+Vứt rác đúng nơi quy định là thực hiện điều gì? | Nội quy giữ vệ sinh trường lớp | Một trò chơi | Việc của cô lao công | Không cần thiết
+## Chủ đề 8: Phòng tránh tai nạn thương tích
+Đồ vật nào có thể gây tai nạn cho em? | Dao, kéo, ổ điện | Gối, chăn | Sách, vở | Bút chì màu
+Để tránh bị điện giật, em không được làm gì? | Chọc tay, đồ vật vào ổ điện | Bật đèn khi có người lớn | Học bài | Tắt quạt
+Để tránh đuối nước, em cần làm gì? | Không chơi gần ao hồ, sông suối một mình | Tắm sông một mình | Nhảy xuống giếng | Đi chơi ven hồ không ai trông
+Khi bị chảy máu do đứt tay, em cần làm gì? | Báo người lớn để được sơ cứu | Giấu đi | Dùng tay bẩn bịt lại | Khóc mà không nói
+Chơi trò nào có thể bị ngã? | Trèo lên lan can | Đọc sách | Vẽ tranh | Xếp hình
+Khi thấy bạn đùa với lửa, em nên làm gì? | Khuyên bạn dừng lại và báo người lớn | Chơi cùng | Đứng xem | Cổ vũ
+Uống nhầm thuốc có thể gây ra điều gì? | Ngộ độc nguy hiểm | Khỏe hơn | Cao hơn | Không sao
+Khi đi bộ qua đường, em cần làm gì? | Nắm tay người lớn, đi trên vạch kẻ | Chạy ngang | Vừa đi vừa chơi | Đi khi đèn đỏ
+Bỏng có thể xảy ra khi nào? | Chạm vào nồi nước sôi, bàn là nóng | Đọc sách | Tưới cây | Gấp quần áo
+Em có thể bị hóc dị vật khi nào? | Vừa ăn vừa cười đùa, ngậm đồ chơi nhỏ | Ngồi ăn từ tốn | Nhai kĩ | Uống nước chậm

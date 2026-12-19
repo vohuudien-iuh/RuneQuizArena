@@ -1,0 +1,34 @@
+# lop=5 mon=mi_thuat
+## Mạch 1: Hình, khối, không gian và bố cục
+Luật xa gần trong tranh là gì? | Vật gần to rõ, vật xa nhỏ mờ | Vật xa to hơn | Mọi vật bằng nhau | Không có quy luật
+Đường tầm mắt là gì? | Đường ngang ngang tầm mắt người vẽ | Đường viền khung tranh | Một nét trang trí | Đường chéo tranh
+Bố cục cân đối là gì? | Các hình ảnh sắp xếp hài hòa, không lệch hẳn một bên | Dồn hết sang một góc | Chồng chéo | Để trống toàn bộ
+Tạo hình 3D từ vật liệu tái chế cần gì? | Ý tưởng, vật liệu, cách ghép nối chắc chắn | Chỉ cần bút chì | Chỉ cần màu nước | Không cần gì
+Kiến trúc là loại hình nghệ thuật về gì? | Thiết kế công trình, nhà cửa | Âm nhạc | Múa | Văn học
+Tranh vẽ theo nhóm có ưu điểm gì? | Kết hợp ý tưởng của nhiều người | Rối hơn | Chậm hơn | Không có ưu điểm
+Vẽ minh họa truyện cần thể hiện điều gì? | Nội dung, nhân vật chính của truyện | Tên tác giả thật to | Chỉ màu sắc | Không liên quan nội dung
+Không gian âm (khoảng trống) trong tranh có vai trò gì? | Làm nổi bật hình ảnh chính, tạo thoáng | Không có vai trò | Làm tranh rối | Làm bẩn tranh
+Khối cơ bản nào thường dùng làm phần thân khi nặn người? | Khối trụ, khối hộp | Khối tam giác nhỏ | Hình tròn phẳng | Nét thẳng
+Tỉ lệ cơ thể người trưởng thành thường cao bằng khoảng mấy lần đầu? | Khoảng 7 – 8 lần | 2 lần | 3 lần | 15 lần
+## Mạch 2: Màu sắc và chất liệu
+Chất liệu sơn mài là chất liệu truyền thống của nước nào? | Việt Nam | Pháp | Mỹ | Ai Cập
+Tranh lụa vẽ trên chất liệu gì? | Vải lụa | Giấy báo | Kính | Gỗ thô
+Họa sĩ Tô Ngọc Vân nổi tiếng với bức tranh nào? | Thiếu nữ bên hoa huệ | Mona Lisa | Hoa hướng dương | Đêm đầy sao
+Bức tranh "Mona Lisa" của họa sĩ nào? | Lê-ô-nác-đô đa Vin-xi | Van Gốc | Pi-cát-xô | Tô Ngọc Vân
+Bức tranh "Hoa hướng dương" là của họa sĩ nào? | Van Gốc | Đa Vin-xi | Bùi Xuân Phái | Nguyễn Gia Trí
+Họa sĩ Bùi Xuân Phái nổi tiếng với tranh về đề tài gì? | Phố cổ Hà Nội | Biển đảo | Rừng núi Tây Nguyên | Vũ trụ
+Màu sắc trong tranh cổ động nên thế nào? | Tươi sáng, tương phản, thu hút | Mờ nhạt | Tối tăm | Chỉ một màu xám
+In tranh bằng khuôn in (in độc bản) là gì? | Tạo hình trên khuôn rồi in sang giấy | Vẽ bằng máy tính | Chụp ảnh | Nặn đất
+Chất liệu nào thường dùng để làm tượng ngoài trời? | Đá, đồng | Giấy | Vải | Bột mì
+Pha màu bổ túc với nhau thường cho màu gì? | Màu xám, nâu trung tính | Màu tươi hơn | Màu trắng | Màu vàng chói
+## Mạch 3: Mĩ thuật ứng dụng và di sản
+Thiết kế áp phích bảo vệ môi trường cần có gì? | Khẩu hiệu ngắn, hình ảnh ý nghĩa | Chỉ có chữ dày đặc | Chỉ có màu đen | Không cần chủ đề
+Thiết kế đồ dùng học tập cần đảm bảo điều gì? | Đẹp, tiện dụng, an toàn | Chỉ cần đẹp | Chỉ cần to | Không cần dùng được
+Thánh địa Mỹ Sơn nổi tiếng với kiến trúc gì? | Đền tháp Chăm | Chùa gỗ | Nhà rông | Lâu đài châu Âu
+Nhà rông Tây Nguyên có đặc điểm gì? | Mái cao, nhọn như lưỡi rìu | Mái bằng | Nhà ống nhiều tầng | Nhà kính
+Phố cổ Hội An được UNESCO công nhận là gì? | Di sản văn hóa thế giới | Di sản thiên nhiên | Kì quan nhân tạo mới | Khu công nghiệp
+Bảo tồn di sản mĩ thuật có ý nghĩa gì? | Giữ gìn giá trị văn hóa cho thế hệ sau | Không có ý nghĩa | Làm mất thời gian | Lãng phí
+Thiết kế trang phục từ vật liệu tái chế cần chú ý gì? | Sáng tạo, an toàn, mặc được | Dùng đồ sắc nhọn | Dùng hóa chất độc | Không cần may chắc
+Thiết kế sản phẩm số (thiệp điện tử) cần công cụ gì? | Phần mềm đồ họa trên máy tính | Búa đinh | Đất sét | Kéo thép
+Tượng Phật bà Quan Âm nghìn mắt nghìn tay nổi tiếng ở chùa nào? | Chùa Bút Tháp | Chùa Một Cột | Chùa Thiên Mụ | Chùa Hương
+Khi giới thiệu sản phẩm mĩ thuật, em cần nói gì? | Tên, ý tưởng, chất liệu, cách làm | Chỉ giá tiền | Chê sản phẩm bạn | Không nói gì

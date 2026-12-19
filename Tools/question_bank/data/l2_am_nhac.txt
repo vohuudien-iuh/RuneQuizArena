@@ -1,0 +1,34 @@
+# lop=2 mon=am_nhac
+## Mạch 1: Hát
+Hát đúng nhịp nghĩa là gì? | Hát theo đúng phách, không nhanh không chậm | Hát thật nhanh | Hát thật chậm | Hát tùy ý
+Khi hát, em cần thể hiện thế nào? | Rõ lời, đúng giai điệu, có cảm xúc | Lí nhí | La hét | Hát sai lời
+Hát lĩnh xướng là gì? | Một người hát một đoạn, mọi người hát tiếp | Cả lớp hát cùng lúc | Không ai hát | Chỉ đọc lời
+Hát đối đáp là gì? | Hai nhóm hát luân phiên các câu | Hát một mình | Hát im lặng | Hát rất to cùng lúc
+Hát đồng ca là gì? | Nhiều người cùng hát | Một người hát | Hai người hát | Chỉ đàn không hát
+Để giữ giọng hát tốt, em nên làm gì? | Uống nước ấm, không la hét | Ăn nhiều đồ lạnh | Hét to mỗi ngày | Hát khi bị đau họng
+Khi biểu diễn trước lớp, em nên thế nào? | Tự tin, tươi cười | Quay lưng | Che mặt | Bỏ chạy
+Vận động phụ họa khi hát giúp gì? | Bài hát sinh động hơn | Quên lời | Mệt mỏi | Không có ích
+Bài hát về mái trường thường có nội dung gì? | Tình yêu thầy cô, bạn bè, trường lớp | Đánh nhau | Chiến tranh | Buồn bã
+Khi hát hòa giọng, em cần chú ý gì? | Lắng nghe để hát hòa với các bạn | Hát to hơn mọi người | Hát khác lời | Hát trước
+## Mạch 2: Nghe nhạc và thường thức âm nhạc
+Bản nhạc có tốc độ nhanh thường gợi cảm giác gì? | Vui tươi, sôi nổi | Buồn bã | Buồn ngủ | Sợ hãi
+Bản nhạc có tốc độ chậm thường gợi cảm giác gì? | Nhẹ nhàng, êm dịu | Gấp gáp | Ồn ào | Hoảng hốt
+Dân ca là gì? | Bài hát do nhân dân sáng tác, truyền miệng | Bài hát nước ngoài | Bài hát quảng cáo | Bài hát mới sáng tác hôm qua
+Hát ru là gì? | Bài hát ru em bé ngủ | Bài hát hành quân | Bài hát thể thao | Bài hát quảng cáo
+Nhạc sĩ Phạm Tuyên sáng tác nhiều bài hát cho đối tượng nào? | Thiếu nhi | Người già | Bộ đội | Vận động viên
+Khi nghe nhạc ở nơi công cộng, em cần làm gì? | Giữ trật tự, không làm phiền người khác | Bật loa to | La hét | Chạy nhảy
+Âm thanh cao là âm thanh như thế nào? | Thanh, sắc như tiếng chim hót | Trầm như tiếng trống lớn | Ồn như tiếng máy | Không nghe thấy
+Âm thanh trầm là âm thanh như thế nào? | Thấp, ấm như tiếng trống lớn | Thanh như tiếng chim | Rất chói | Như tiếng còi
+Nghe nhạc giúp em điều gì? | Thư giãn, yêu âm nhạc | Mệt mỏi | Buồn chán | Không có ích
+Ca sĩ là người làm gì? | Hát, biểu diễn bài hát | Sáng tác thơ | Vẽ tranh | Đóng phim hoạt hình
+## Mạch 3: Đọc nhạc và nhạc cụ
+Thứ tự 7 nốt nhạc là gì? | Đô, Rê, Mi, Pha, Son, La, Si | Đô, Mi, Rê, Son, Pha, La, Si | La, Son, Pha, Mi, Rê, Đô, Si | Si, Đô, Rê, Mi, Pha, Son, La
+Khuông nhạc có mấy dòng kẻ? | 5 dòng | 4 dòng | 6 dòng | 3 dòng
+Khóa Son được đặt ở đâu? | Đầu khuông nhạc | Cuối khuông nhạc | Giữa bài | Không cần đặt
+Nốt nhạc đứng ngay sau nốt Mi là nốt nào? | Pha | Son | Rê | La
+Thanh phách dùng để làm gì trong lớp học âm nhạc? | Gõ đệm theo nhịp | Viết bài | Vẽ tranh | Đo độ dài
+Trống con (trống nhỏ) là nhạc cụ thuộc nhóm nào? | Nhạc cụ gõ | Nhạc cụ thổi | Nhạc cụ dây | Nhạc cụ phím
+Kèn phím (melodica) chơi bằng cách nào? | Thổi và bấm phím | Gõ | Kéo dây | Lắc
+Gõ đệm theo phách là gì? | Gõ đều theo từng phách của bài hát | Gõ lung tung | Gõ thật nhanh | Không gõ
+Song loan là nhạc cụ của vùng nào nổi tiếng? | Nam Bộ | Tây Bắc | Châu Âu | Bắc Cực
+Đàn bầu có mấy dây? | 1 dây | 2 dây | 4 dây | 6 dây

@@ -1,0 +1,34 @@
+# lop=5 mon=am_nhac
+## Mạch 1: Hát
+Hát diễn cảm là gì? | Hát thể hiện đúng tình cảm, sắc thái của bài | Hát đều đều | Hát thật to | Hát sai lời
+Bài hát "Như có Bác Hồ trong ngày vui đại thắng" của nhạc sĩ nào? | Phạm Tuyên | Văn Cao | Hoàng Vân | Lưu Hữu Phước
+Hát canon (hát đuổi) là gì? | Các nhóm hát cùng giai điệu nhưng vào lệch nhau | Hát một mình | Hát im lặng | Hát ngược bài
+Khi hát cao, em cần làm gì để không bị gào? | Lấy hơi sâu, hát nhẹ nhàng | Hét thật to | Nín thở | Hát bằng mũi
+Kí hiệu "cresc." trong bài hát có nghĩa là gì? | To dần | Nhỏ dần | Nhanh dần | Chậm dần
+Kí hiệu "dim." trong bài hát có nghĩa là gì? | Nhỏ dần | To dần | Nhanh lên | Ngừng
+Tác dụng của việc chia câu, lấy hơi đúng là gì? | Hát liền mạch, không đứt hơi giữa chừng | Hát nhanh hơn | Hát to hơn | Không có tác dụng
+Khi biểu diễn song ca, hai người cần làm gì? | Phối hợp nhịp nhàng, lắng nghe nhau | Hát tranh nhau | Hát khác bài | Mỗi người một nhịp
+Bài hát mang tính chất hành khúc thường được hát thế nào? | Khỏe khoắn, dứt khoát | Uể oải | Thì thầm | Rất chậm buồn
+Hát bè ba là có mấy giai điệu cùng vang lên? | 3 | 2 | 1 | 4
+## Mạch 2: Nghe nhạc và thường thức âm nhạc
+Nhạc sĩ Văn Cao sáng tác bài hát nổi tiếng nào? | Tiến quân ca | Quê hương tươi đẹp | Một con vịt | Em yêu trường em
+Nhạc sĩ Hoàng Vân sáng tác bài "Hò kéo pháo" về chiến dịch nào? | Điện Biên Phủ | Hồ Chí Minh | Biên giới | Việt Bắc
+Nhạc sĩ Sô-panh (Chopin) nổi tiếng với nhạc cụ nào? | Đàn piano | Đàn bầu | Kèn trumpet | Trống
+Nghệ thuật Bài Chòi được UNESCO công nhận là di sản ở vùng nào? | Trung Bộ | Tây Bắc | Nam Bộ | Thủ đô
+Hát Xoan là dân ca của tỉnh nào? | Phú Thọ | Bắc Ninh | Huế | Cần Thơ
+Nhạc không lời là gì? | Bản nhạc chỉ có giai điệu nhạc cụ, không có lời hát | Bài hát không có giai điệu | Bài thơ | Tiếng nói
+Âm nhạc truyền thống Việt Nam cần được làm gì? | Giữ gìn và phát huy | Bỏ đi | Quên lãng | Thay thế hết
+Nhạc cụ nào thuộc bộ gõ của dàn nhạc dân tộc? | Trống, mõ, thanh la | Sáo, kèn | Đàn tranh, đàn bầu | Đàn nhị
+Ngày Quốc tế Âm nhạc là ngày nào? | 1 tháng 10 | 1 tháng 6 | 20 tháng 11 | 2 tháng 9
+Khi nghe nhạc, cảm nhận về tốc độ, cường độ giúp em điều gì? | Hiểu được tính chất, cảm xúc bản nhạc | Không có ích | Hát sai | Quên bài
+## Mạch 3: Đọc nhạc và nhạc cụ
+Nhịp 4/4 có mấy phách trong một ô nhịp? | 4 phách | 3 phách | 2 phách | 6 phách
+Nốt móc kép có trường độ bằng mấy phần của nốt móc đơn? | Một nửa | Gấp đôi | Bằng nhau | Gấp bốn
+Dấu thăng (#) đặt trước nốt nhạc có tác dụng gì? | Nâng cao nốt lên nửa cung | Hạ thấp nửa cung | Kéo dài nốt | Ngắt nốt
+Dấu giáng (b) đặt trước nốt nhạc có tác dụng gì? | Hạ thấp nốt xuống nửa cung | Nâng cao nửa cung | Lặp lại nốt | Làm nốt im lặng
+Dấu hoàn (♮) có tác dụng gì? | Đưa nốt về cao độ tự nhiên | Nâng cao một cung | Hạ thấp một cung | Kéo dài nốt
+Dấu nhắc lại (hai chấm bên vạch kép) dùng để làm gì? | Hát hoặc chơi lại đoạn nhạc | Kết thúc bài | Ngừng nghỉ | Đổi nhịp
+Trong nhịp 3/4, phách mạnh là phách thứ mấy? | Phách thứ nhất | Phách thứ hai | Phách thứ ba | Không có
+Nốt Si (khóa Son) nằm ở dòng kẻ thứ mấy? | Dòng thứ 3 | Dòng thứ 1 | Dòng thứ 4 | Dòng thứ 5
+Tiết tấu là gì? | Sự kết hợp các âm thanh dài ngắn khác nhau | Độ cao của âm | Tên bài hát | Nhạc cụ
+Khi chơi đàn phím điện tử, tư thế đúng là gì? | Ngồi thẳng, cổ tay thả lỏng, ngón tay cong tự nhiên | Nằm nghiêng | Đứng một chân | Gõ bằng cả bàn tay

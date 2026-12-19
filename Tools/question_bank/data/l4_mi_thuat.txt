@@ -1,0 +1,34 @@
+# lop=4 mon=mi_thuat
+## Mạch 1: Hình, khối, không gian và bố cục
+Bố cục tranh là gì? | Cách sắp xếp các hình ảnh trong tranh | Màu sắc của tranh | Khung tranh | Tên tranh
+Hình ảnh chính trong tranh thường được vẽ thế nào? | To, rõ, ở vị trí nổi bật | Nhỏ xíu ở góc | Mờ nhạt | Bị che khuất
+Vật ở gần trong tranh thường được vẽ thế nào? | To và rõ hơn vật ở xa | Nhỏ hơn vật ở xa | Mờ hơn vật ở xa | Không vẽ
+Vật ở xa trong tranh thường được vẽ thế nào? | Nhỏ và mờ hơn | To và đậm hơn | Rõ nét nhất | Không khác gì
+Không gian trong tranh được tạo bởi điều gì? | Xa gần, đậm nhạt, to nhỏ | Chỉ một màu | Chữ viết | Khung tranh
+Phù điêu là gì? | Hình khối nổi trên một mặt phẳng | Tượng tròn đứng tự do | Tranh vẽ màu nước | Bức ảnh
+Tượng tròn có đặc điểm gì? | Xem được từ nhiều phía | Chỉ xem được một mặt | Phẳng như tranh | Không có khối
+Vẽ tranh theo đề tài gia đình nên chọn hình ảnh gì? | Các thành viên sinh hoạt cùng nhau | Xe tăng chiến đấu | Quái vật | Bãi rác
+Tỉ lệ khuôn mặt người: hai mắt thường nằm khoảng vị trí nào? | Khoảng giữa chiều cao khuôn mặt | Trên đỉnh đầu | Dưới cằm | Sát tai
+Tạo dáng nhân vật bằng dây thép hoặc giấy giúp hiểu điều gì? | Các tư thế, chuyển động của người | Màu da | Giọng nói | Tính cách
+## Mạch 2: Màu sắc và đậm nhạt
+Màu sắc hài hòa là gì? | Các màu kết hợp dễ chịu, cân đối | Các màu chói lóa lộn xộn | Chỉ dùng màu đen | Không có màu
+Ánh sáng chiếu vào vật tạo ra những phần nào? | Sáng, tối, bóng đổ | Chỉ phần sáng | Chỉ bóng đổ | Không có gì
+Vẽ đậm nhạt bằng bút chì giúp gì? | Diễn tả khối và ánh sáng | Làm bẩn tranh | Không có tác dụng | Xóa nét vẽ
+Gam màu là gì? | Nhóm màu có sự liên kết tạo cảm giác chung | Một nốt nhạc | Khối lượng màu | Tên bức tranh
+Tranh dùng gam màu nóng thường thể hiện không khí gì? | Lễ hội, vui tươi, sôi động | Đêm lạnh lẽo | Buồn bã | Yên tĩnh
+Để diễn tả trời đêm, em nên dùng màu nào? | Xanh thẫm, tím, đen | Vàng tươi, cam | Hồng nhạt | Trắng
+Màu sắc trong tranh ảnh hưởng đến điều gì? | Cảm xúc của người xem | Kích thước tranh | Cân nặng tranh | Giá khung
+Phần nào của vật thường đậm nhất? | Phần tối, xa nguồn sáng | Phần gần nguồn sáng | Phần được chiếu sáng nhất | Không có phần nào
+Khi pha màu, thêm màu đen vào sẽ làm màu thế nào? | Đậm, tối hơn | Sáng hơn | Nhạt hơn | Tươi hơn
+Tranh tĩnh vật là tranh vẽ gì? | Đồ vật, hoa quả | Con người đang chạy | Phong cảnh rộng | Con vật hoạt động
+## Mạch 3: Mĩ thuật ứng dụng và di sản
+Thiết kế sản phẩm thời trang cần quan tâm điều gì? | Kiểu dáng, màu sắc, chất liệu | Chỉ giá tiền | Chỉ tên gọi | Không cần gì
+Hoa văn chim Lạc thường thấy trên hiện vật nào? | Trống đồng Đông Sơn | Ti vi | Điện thoại | Máy bay
+Chùa Một Cột nằm ở thành phố nào? | Hà Nội | Huế | Đà Nẵng | Hội An
+Khuê Văn Các là biểu tượng của địa danh nào? | Văn Miếu – Quốc Tử Giám | Cố đô Huế | Phố cổ Hội An | Nhà thờ Đức Bà
+Thiết kế túi đựng quà từ giấy cũ thể hiện điều gì? | Sáng tạo, bảo vệ môi trường | Lãng phí | Không cẩn thận | Phá hoại
+Mĩ thuật ứng dụng là gì? | Mĩ thuật áp dụng vào đồ dùng, sản phẩm phục vụ đời sống | Chỉ vẽ tranh treo tường | Chỉ nặn tượng | Không có ích
+Tranh cổ động thường có đặc điểm gì? | Hình ảnh rõ, chữ ngắn gọn, màu nổi bật | Nhiều chữ nhỏ khó đọc | Màu tối mờ | Không có chủ đề
+Tem thư Việt Nam thường giới thiệu điều gì? | Danh lam, nhân vật, sự kiện của đất nước | Quảng cáo đồ ăn nhanh | Truyện cười | Bài tập Toán
+Gốm Chu Đậu là gốm truyền thống của tỉnh nào? | Hải Dương | Lâm Đồng | Cà Mau | Lạng Sơn
+Khi tham quan bảo tàng, em cần làm gì? | Không chạm vào hiện vật, giữ trật tự | Sờ vào hiện vật | Chạy nhảy | Ăn uống

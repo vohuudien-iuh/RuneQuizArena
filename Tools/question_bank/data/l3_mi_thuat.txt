@@ -1,0 +1,34 @@
+# lop=3 mon=mi_thuat
+## Mạch 1: Chấm, nét, hình, khối
+Hình và khối khác nhau ở điểm nào? | Hình phẳng 2 chiều, khối có 3 chiều | Hình có màu, khối không màu | Hình to hơn khối | Không khác nhau
+Đường diềm là gì? | Hoa văn trang trí lặp lại thành dải | Một bức tranh phong cảnh | Một khối hình | Một loại màu
+Trang trí hình vuông thường đặt họa tiết chính ở đâu? | Ở giữa | Ở một góc | Ngoài hình vuông | Không cần họa tiết chính
+Tạo hình bằng cách xé dán giấy cần những gì? | Giấy màu, hồ dán | Màu sơn dầu | Đất sét | Gỗ
+Khối hộp chữ nhật có bao nhiêu mặt? | 6 mặt | 4 mặt | 8 mặt | 5 mặt
+Nhịp điệu trong tranh được tạo ra như thế nào? | Lặp lại, nhắc lại hình, màu, nét | Chỉ vẽ một hình | Không dùng màu | Vẽ lộn xộn
+Tạo hình con vật bằng đất nặn cần chú ý gì? | Đặc điểm hình dáng của con vật | Màu sắc của tường | Âm thanh con vật | Không cần quan sát
+Hình mảng là gì? | Phần diện tích được giới hạn bởi nét hoặc màu | Một âm thanh | Một nốt nhạc | Một con số
+Tỉ lệ trong tranh vẽ người giúp gì? | Hình người cân đối, đúng dáng | Hình người méo mó | Không có tác dụng | Tranh tối hơn
+Điêu khắc là loại hình nghệ thuật tạo ra sản phẩm gì? | Tượng, phù điêu (có khối) | Bài hát | Bài thơ | Điệu múa
+## Mạch 2: Màu sắc
+Màu nóng là những màu nào? | Đỏ, cam, vàng | Xanh lam, tím | Xanh lá, lam | Trắng, xám
+Màu lạnh là những màu nào? | Xanh lam, xanh lá, tím | Đỏ, cam | Vàng, đỏ | Cam, hồng
+Màu nóng gợi cảm giác gì? | Ấm áp, sôi động | Mát mẻ, yên tĩnh | Lạnh lẽo | Buồn bã
+Màu lạnh gợi cảm giác gì? | Mát mẻ, dịu dàng | Nóng bức | Rực lửa | Ồn ào
+Đậm nhạt của màu giúp tranh thế nào? | Có chiều sâu, nổi rõ chủ đề | Phẳng lì | Mờ nhạt | Rối mắt
+Màu tương phản là gì? | Các màu đặt cạnh nhau làm nổi bật nhau | Các màu giống hệt nhau | Chỉ có màu đen | Màu không nhìn thấy
+Để vẽ cảnh biển mùa hè, em nên dùng gam màu nào? | Xanh lam, vàng cát | Đen xám | Nâu tối | Tím than
+Màu đỏ và màu xanh lá là cặp màu gì? | Bổ túc (tương phản) | Giống nhau | Cùng gam lạnh | Màu trung tính
+Pha màu lam với nhiều màu trắng được màu gì? | Xanh lam nhạt | Xanh lam đậm | Đen | Tím đậm
+Màu đen, trắng, xám được gọi là màu gì? | Màu trung tính | Màu nóng | Màu lạnh | Màu cơ bản
+## Mạch 3: Mĩ thuật ứng dụng và di sản
+Tranh dân gian Hàng Trống thuộc địa phương nào? | Hà Nội | Bắc Ninh | Huế | Cần Thơ
+Tranh Đông Hồ được in trên loại giấy gì? | Giấy điệp | Giấy báo | Giấy A4 | Giấy bóng
+Gốm Bát Tràng là sản phẩm của nghề gì? | Nghề làm gốm | Nghề dệt | Nghề mộc | Nghề rèn
+Thiết kế bìa sách cần có những gì? | Tên sách, hình minh họa, tên tác giả | Chỉ có màu | Chỉ có chữ số | Không cần gì
+Khi trưng bày sản phẩm mĩ thuật, em cần làm gì? | Sắp xếp gọn gàng, có tên sản phẩm | Để lộn xộn | Chồng lên nhau | Giấu đi
+Tượng đài thường được đặt ở đâu? | Quảng trường, công viên | Trong tủ lạnh | Dưới gầm bàn | Trong cặp sách
+Logo (biểu trưng) là gì? | Hình ảnh đại diện cho một tổ chức, sự kiện | Một bài hát | Một bài văn | Một con số
+Trang phục dân tộc có hoa văn thể hiện điều gì? | Bản sắc văn hóa dân tộc | Không có ý nghĩa | Chỉ để vui | Quảng cáo
+Làm mô hình ngôi nhà từ hộp giấy cũ thể hiện điều gì? | Sáng tạo, tái sử dụng vật liệu | Lãng phí | Phá hoại | Không có ích
+Bảo tàng Mĩ thuật Việt Nam nằm ở đâu? | Hà Nội | Đà Lạt | Cà Mau | Sa Pa

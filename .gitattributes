@@ -1,0 +1,12 @@
+* text=auto
+*.unity -text
+*.prefab -text
+*.asset -text
+*.mat -text
+*.meta -text
+*.sh text eol=lf
+*.onnx binary
+*.fbx binary
+*.wav binary
+*.mp3 binary
+*.pt binary

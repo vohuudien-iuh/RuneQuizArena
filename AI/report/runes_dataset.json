@@ -1,0 +1,51 @@
+{
+  "model": "runes",
+  "classes": [
+    "triangle",
+    "lightning",
+    "spiral",
+    "square",
+    "circle",
+    "star",
+    "heart"
+  ],
+  "vi_names": [
+    "Tam giác",
+    "Tia sét",
+    "Xoắn ốc",
+    "Hình vuông",
+    "Hình tròn",
+    "Ngôi sao",
+    "Trái tim"
+  ],
+  "total": 42000,
+  "per_class": {
+    "triangle": 6000,
+    "lightning": 6000,
+    "spiral": 6000,
+    "square": 6000,
+    "circle": 6000,
+    "star": 6000,
+    "heart": 6000
+  },
+  "sources": {
+    "triangle": "Quick, Draw!",
+    "lightning": "Quick, Draw!",
+    "spiral": "Tự sinh (synthetic)",
+    "square": "Quick, Draw!",
+    "circle": "Quick, Draw!",
+    "star": "Quick, Draw!",
+    "heart": "Tự sinh (synthetic)"
+  },
+  "split_ratio": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "split_counts": {
+    "train": 33600,
+    "val": 4200,
+    "test": 4200
+  },
+  "seconds": 140.4
+}

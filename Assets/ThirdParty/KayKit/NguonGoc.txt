@@ -1,0 +1,9 @@
+KayKit - Character Pack: Skeletons (Free 1.1) + KayKit - Character Animations (Free 1.1)
+Tac gia: Kay Lousberg (www.kaylousberg.com) - Giay phep: CC0 1.0 (xem License_KayKit_Skeletons.txt)
+Nguon: https://kaylousberg.itch.io/kaykit-skeletons , https://kaylousberg.itch.io/kaykit-character-animations (tai 13/11/2026)
+
+SkeletonRogue.fbx = Skeleton_Rogue + 2 x Skeleton_Blade (handslot.r/.l)
+SkeletonMage.fbx  = Skeleton_Mage + Skeleton_Staff (handslot.r)
+Ghep bang Blender 5.2.2, moi file chi giu 5 hoat anh boss dung (doi ten):
+  Rogue: Idle=Melee_Unarmed_Idle, Attack=Melee_Dualwield_Attack_Stab, Hit=Hit_A, Death=Skeletons_Death, Roar=Skeletons_Taunt
+  Mage : Idle=Idle_A, Attack=Ranged_Magic_Shoot, Hit=Hit_A, Death=Skeletons_Death, Roar=Ranged_Magic_Summon

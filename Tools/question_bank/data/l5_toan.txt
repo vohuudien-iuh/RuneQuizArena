@@ -1,0 +1,21 @@
+# lop=5 mon=toan
+## Chủ đề 1: Ôn tập và bổ sung
+@gen g5_on_tap 16
+## Chủ đề 2: Số thập phân
+@gen g5_so_thap_phan 16
+## Chủ đề 3: Một số đơn vị đo diện tích
+@gen g5_dien_tich 14
+## Chủ đề 4: Các phép tính với số thập phân
+@gen g5_phep_tinh_stp 16
+## Chủ đề 5: Một số hình phẳng
+@gen g5_hinh_phang 16
+## Chủ đề 7: Tỉ số và các bài toán liên quan
+@gen g5_ti_so 16
+## Chủ đề 8: Thể tích. Đơn vị đo thể tích
+@gen g5_the_tich 14
+## Chủ đề 9: Diện tích và thể tích của một số hình khối
+@gen g5_hinh_khoi 16
+## Chủ đề 10: Số đo thời gian, vận tốc. Các bài toán liên quan đến chuyển động đều
+@gen g5_chuyen_dong 16
+## Chủ đề 11: Một số yếu tố thống kê và xác suất
+@gen g5_thong_ke 14

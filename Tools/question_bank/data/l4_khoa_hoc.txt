@@ -1,0 +1,80 @@
+# lop=4 mon=khoa_hoc
+## Chủ đề 1: Chất
+Nước tinh khiết có tính chất gì? | Không màu, không mùi, không vị | Có màu xanh | Có vị ngọt | Có mùi thơm
+Nước ở thể rắn gọi là gì? | Nước đá | Hơi nước | Nước lỏng | Mây
+Khi đun sôi, nước chuyển từ thể lỏng sang thể nào? | Thể khí (hơi nước) | Thể rắn | Vẫn thể lỏng | Thể dẻo
+Ở điều kiện bình thường, nước sôi ở bao nhiêu độ C? | 100 °C | 0 °C | 50 °C | 37 °C
+Nước đóng băng ở bao nhiêu độ C? | 0 °C | 100 °C | 10 °C | −50 °C
+Vòng tuần hoàn của nước trong tự nhiên gồm các quá trình nào? | Bay hơi, ngưng tụ, mưa | Chỉ có mưa | Chỉ có bay hơi | Đóng băng mãi mãi
+Không khí có những thành phần chính nào? | Khí ni-tơ và khí ô-xi | Chỉ có khí ô-xi | Chỉ có hơi nước | Khí các-bô-níc và bụi
+Thành phần nào của không khí cần cho sự cháy? | Khí ô-xi | Khí ni-tơ | Hơi nước | Bụi
+Không khí bị ô nhiễm do nguyên nhân nào? | Khói xe, khói nhà máy, đốt rác | Trồng cây xanh | Dùng năng lượng mặt trời | Đi xe đạp
+Cách làm sạch nước đơn giản ở gia đình là gì? | Lọc và đun sôi | Thêm đường | Để ngoài nắng một giờ | Khuấy đều
+Vì sao cần tiết kiệm nước? | Nguồn nước sạch có hạn | Nước rất nhiều không bao giờ hết | Để nước bẩn đi | Không cần tiết kiệm
+Nước có thể hòa tan chất nào? | Muối, đường | Cát | Sỏi | Dầu ăn
+Không khí có ở đâu? | Ở xung quanh mọi vật và trong chỗ rỗng của vật | Chỉ ở trên trời | Chỉ ở trong bóng bay | Không có ở đâu
+Gió được tạo ra do đâu? | Không khí chuyển động | Mặt Trăng | Nước biển | Cây cối rung
+## Chủ đề 2: Năng lượng
+Vật nào tự phát ra ánh sáng? | Mặt Trời | Mặt Trăng | Cái gương | Tờ giấy trắng
+Ta nhìn thấy vật khi nào? | Có ánh sáng từ vật truyền vào mắt | Nhắm mắt lại | Trong bóng tối hoàn toàn | Khi vật phát ra âm thanh
+Bóng của vật xuất hiện ở đâu? | Phía sau vật, ngược phía với nguồn sáng | Cùng phía với nguồn sáng | Phía trên vật | Không có bóng
+Vật nào cho ánh sáng truyền qua? | Tấm kính trong | Tấm gỗ | Bức tường | Tấm sắt
+Âm thanh được tạo ra do đâu? | Vật rung động | Vật đứng yên | Ánh sáng | Nhiệt độ
+Âm thanh có thể truyền qua môi trường nào? | Chất khí, chất lỏng, chất rắn | Chỉ chất khí | Chỉ chân không | Không truyền được
+Tiếng ồn quá to có hại gì? | Ảnh hưởng đến tai và sức khỏe | Giúp ngủ ngon | Tốt cho tai | Không có hại
+Vật dẫn nhiệt tốt là vật nào? | Nồi nhôm | Cán gỗ | Miếng xốp | Bông
+Vật cách nhiệt tốt là vật nào? | Miếng xốp | Thìa sắt | Nồi đồng | Thanh nhôm
+Vì sao cán xoong thường làm bằng nhựa hoặc gỗ? | Nhựa, gỗ dẫn nhiệt kém, không bị bỏng tay | Để đẹp hơn | Để nặng hơn | Để nấu nhanh hơn
+Nhiệt kế dùng để làm gì? | Đo nhiệt độ | Đo chiều dài | Đo khối lượng | Đo thời gian
+Nhiệt độ cơ thể người khỏe mạnh khoảng bao nhiêu? | Khoảng 37 °C | 100 °C | 20 °C | 45 °C
+Không nên đọc sách ở nơi thiếu ánh sáng vì sao? | Có hại cho mắt | Đọc nhanh hơn | Tốt cho mắt | Không ảnh hưởng gì
+## Chủ đề 3: Thực vật và động vật
+Thực vật cần gì để sống và phát triển? | Nước, ánh sáng, không khí, chất khoáng | Chỉ cần nước | Chỉ cần bóng tối | Kẹo và sữa
+Trong quá trình quang hợp, cây hấp thụ khí gì? | Khí các-bô-níc | Khí ô-xi | Khí ni-tơ | Hơi nước
+Trong quá trình quang hợp, cây thải ra khí gì? | Khí ô-xi | Khí các-bô-níc | Khí ni-tơ | Khói
+Cây thiếu ánh sáng lâu ngày sẽ thế nào? | Yếu ớt, lá vàng úa | Xanh tốt hơn | Ra nhiều quả | Không thay đổi
+Động vật cần gì để sống? | Thức ăn, nước, không khí, ánh sáng | Chỉ cần ánh sáng | Chỉ cần nước | Không cần gì
+Con vật nào ăn cỏ? | Con bò | Con hổ | Con cá mập | Con đại bàng
+Con vật nào ăn thịt? | Con hổ | Con thỏ | Con bò | Con dê
+Con vật nào ăn tạp (cả thực vật và động vật)? | Con lợn | Con hổ | Con bò | Con ngựa
+Vì sao người ta bón phân cho cây? | Cung cấp chất khoáng cho cây | Để đất cứng hơn | Để diệt cây | Để cây ngừng lớn
+Chăm sóc vật nuôi cần chú ý gì? | Cho ăn uống đủ, giữ chuồng sạch | Bỏ đói | Để chuồng bẩn | Không cho uống nước
+Cây hô hấp vào thời gian nào? | Suốt ngày đêm | Chỉ ban ngày | Chỉ ban đêm | Chỉ khi trời mưa
+Lá cây có màu xanh nhờ chất gì? | Diệp lục | Muối khoáng | Nước | Tinh bột
+## Chủ đề 4: Nấm
+Nấm hương, nấm rơm thuộc loại nấm gì? | Nấm ăn được | Nấm độc | Nấm mốc gây hại | Vi khuẩn
+Nấm sống ở đâu? | Nơi ẩm ướt, có chất hữu cơ | Trên sa mạc khô | Trong nước biển sâu | Trên băng tuyết
+Thức ăn bị mốc có nên ăn không? | Không nên, vì có thể gây ngộ độc | Nên ăn ngay | Ăn phần mốc ngon hơn | Ăn được nếu rửa qua
+Nấm men được dùng để làm gì? | Làm bánh mì | Làm thuốc trừ sâu | Làm phân bón hóa học | Làm thuốc nổ
+Vì sao không nên hái nấm lạ trong rừng để ăn? | Có thể là nấm độc | Vì nấm lạ rất đắt | Vì nấm lạ không có vị | Vì nấm lạ rất cứng
+Cách bảo quản thực phẩm để tránh nấm mốc là gì? | Để nơi khô ráo, thoáng mát hoặc trong tủ lạnh | Để nơi ẩm ướt | Để ngoài trời mưa | Bọc kín khi còn ướt
+Nấm mốc thường xuất hiện trên vật gì? | Bánh mì để lâu nơi ẩm | Đồ sắt khô | Viên đá | Cát khô
+Nấm có tự tạo ra chất dinh dưỡng như cây xanh không? | Không | Có | Chỉ khi có ánh sáng | Chỉ vào mùa hè
+Nấm linh chi thường được dùng để làm gì? | Làm thuốc, đồ uống bồi bổ | Làm gạch | Làm vải | Làm giấy
+Phơi khô thực phẩm giúp gì? | Hạn chế nấm mốc phát triển | Làm nấm mốc phát triển nhanh | Làm thực phẩm ôi thiu | Không có tác dụng
+Ướp muối thực phẩm có tác dụng gì? | Bảo quản thực phẩm lâu hơn | Làm thực phẩm hỏng nhanh | Làm thực phẩm có nấm | Không có tác dụng
+## Chủ đề 5: Con người và sức khỏe
+Nhóm chất bột đường cung cấp gì cho cơ thể? | Năng lượng | Chất xơ | Vitamin C | Muối khoáng
+Thức ăn nào chứa nhiều chất đạm? | Thịt, cá, trứng | Cơm, bánh mì | Dầu ăn | Rau xanh
+Thức ăn nào chứa nhiều chất béo? | Dầu ăn, mỡ, lạc | Cơm | Rau cải | Cam
+Rau quả cung cấp chủ yếu chất gì? | Vitamin, chất khoáng, chất xơ | Chất béo | Chất đạm | Chất bột đường
+Bữa ăn cân đối là bữa ăn thế nào? | Có đủ các nhóm chất với lượng hợp lí | Chỉ ăn thịt | Chỉ ăn rau | Chỉ ăn cơm
+Muối nên ăn như thế nào? | Ăn ít, vừa phải | Ăn càng nhiều càng tốt | Không bao giờ ăn | Ăn một bát mỗi ngày
+Bệnh nào do thiếu i-ốt gây ra? | Bướu cổ | Cận thị | Sâu răng | Cảm cúm
+Thực phẩm an toàn là thực phẩm thế nào? | Sạch, rõ nguồn gốc, còn hạn sử dụng | Có màu sặc sỡ | Để lâu ngày | Không có nhãn mác
+Phòng tránh đuối nước, em cần làm gì? | Học bơi, chỉ bơi khi có người lớn trông | Bơi một mình ở sông | Chơi gần ao hồ | Lội qua suối khi lũ
+Ăn quá nhiều đồ ngọt, đồ béo dễ gây bệnh gì? | Béo phì | Còi xương | Thiếu máu | Bướu cổ
+Uống đủ nước mỗi ngày có lợi gì? | Giúp cơ thể hoạt động tốt | Gây mệt mỏi | Làm tăng cân | Không có lợi gì
+Vitamin D giúp gì cho cơ thể? | Giúp xương chắc khỏe | Giúp nhìn rõ | Giúp tiêu hóa | Giúp ngủ ngon
+## Chủ đề 6: Sinh vật và môi trường
+Chuỗi thức ăn là gì? | Mối quan hệ thức ăn giữa các sinh vật | Dãy thức ăn trên bàn | Danh sách món ăn | Cách nấu ăn
+Trong chuỗi thức ăn "Cỏ → Thỏ → Cáo", sinh vật nào ăn thỏ? | Cáo | Cỏ | Thỏ | Không có
+Sinh vật đứng đầu chuỗi thức ăn thường là gì? | Thực vật | Động vật ăn thịt | Con người | Nấm độc
+Trong chuỗi "Lúa → Chuột → Rắn → Đại bàng", con nào ăn rắn? | Đại bàng | Chuột | Lúa | Rắn
+Nếu chuột bị tiêu diệt hết, số lượng rắn sẽ thế nào? | Giảm đi | Tăng lên | Không đổi | Gấp đôi
+Việc làm nào bảo vệ môi trường sống của sinh vật? | Trồng rừng, không săn bắt động vật hoang dã | Chặt phá rừng | Xả rác ra suối | Đốt nương làm rẫy
+Thực vật cung cấp gì cho động vật? | Thức ăn, nơi ở, khí ô-xi | Chất độc | Khói bụi | Tiếng ồn
+Con người có vai trò gì trong việc giữ cân bằng tự nhiên? | Bảo vệ các loài sinh vật và môi trường | Tiêu diệt các loài | Không có vai trò | Chỉ khai thác
+Sinh vật nào là động vật ăn cỏ trong chuỗi "Cỏ → Châu chấu → Ếch → Rắn"? | Châu chấu | Ếch | Rắn | Cỏ
+Rừng bị chặt phá gây hậu quả gì? | Lũ lụt, sạt lở, mất nơi ở của động vật | Không khí trong lành hơn | Nhiều động vật hơn | Đất màu mỡ hơn
+Vì sao cần bảo vệ các loài động vật quý hiếm? | Để giữ đa dạng sinh học, tránh tuyệt chủng | Để bán lấy tiền | Để nuôi làm cảnh | Không cần thiết

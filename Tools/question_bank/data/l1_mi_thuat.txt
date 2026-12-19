@@ -1,0 +1,34 @@
+# lop=1 mon=mi_thuat
+## Mạch 1: Chấm, nét, hình, khối
+Nét thẳng là nét như thế nào? | Nét không cong, không gấp khúc | Nét uốn lượn | Nét xoắn tròn | Nét gãy nhiều lần
+Nét cong thường gợi hình ảnh gì? | Sóng nước, cầu vồng | Cột điện thẳng | Cạnh bàn | Thước kẻ
+Hình nào được tạo bởi nét cong khép kín? | Hình tròn | Hình vuông | Hình tam giác | Hình chữ nhật
+Chấm có thể dùng để làm gì trong tranh? | Trang trí, tạo hình | Không dùng được | Xóa tranh | Làm bẩn tranh
+Những chấm to nhỏ sắp xếp có thể tạo ra gì? | Hình ảnh, hoa văn | Âm thanh | Mùi hương | Chữ số
+Nét gấp khúc giống hình ảnh gì? | Tia chớp | Mặt trời tròn | Quả bóng | Giọt nước
+Khối khác hình ở điểm nào? | Khối có chiều dày, chiếm chỗ trong không gian | Khối phẳng như tờ giấy | Khối không có màu | Khối chỉ có một nét
+Quả bóng có dạng khối gì? | Khối cầu | Khối hộp | Hình tròn phẳng | Khối tam giác
+Đất nặn dùng để làm gì? | Nặn các hình khối, con vật | Viết bài | Tô màu nước | Cắt giấy
+Nét vẽ lượn sóng thường dùng để vẽ gì? | Mặt nước, sóng biển | Ngôi nhà | Cột cờ | Cái thước
+## Mạch 2: Màu sắc
+Ba màu cơ bản là những màu nào? | Đỏ, vàng, lam | Xanh lá, tím, cam | Đen, trắng, xám | Hồng, nâu, xám
+Mặt trời thường được vẽ màu gì? | Vàng hoặc đỏ | Xanh lam | Đen | Tím
+Lá cây thường có màu gì? | Xanh lá cây | Tím | Đen | Xanh lam đậm
+Khi tô màu, em nên tô thế nào? | Đều tay, không lem ra ngoài | Tô lem ra ngoài | Tô một chỗ đậm thủng giấy | Không tô
+Màu đỏ có trong đồ vật nào? | Lá cờ Tổ quốc | Lá cây | Bầu trời quang | Mây trắng
+Bầu trời ban ngày quang mây thường có màu gì? | Xanh | Đỏ | Đen | Nâu
+Bút sáp màu dùng để làm gì? | Tô màu, vẽ tranh | Viết chính tả | Đo độ dài | Cắt giấy
+Sau khi vẽ xong, em nên làm gì với màu vẽ? | Đậy nắp, cất gọn gàng | Để mở nắp | Vứt lung tung | Bẻ gãy
+Màu nào thường dùng để vẽ biển? | Xanh lam | Đỏ | Vàng | Nâu
+Tranh nhiều màu tươi sáng gợi cảm giác gì? | Vui tươi | Buồn bã | Sợ hãi | Tối tăm
+## Mạch 3: Mĩ thuật ứng dụng và đồ chơi
+Em có thể làm đồ chơi từ vật liệu nào? | Giấy, bìa, vỏ hộp cũ | Kính vỡ | Dao kéo sắc | Pin hỏng
+Tấm thiệp chúc mừng thường dùng để làm gì? | Tặng người thân vào dịp đặc biệt | Lau bàn | Gói rác | Làm bài kiểm tra
+Khi cắt dán giấy, em cần chú ý điều gì? | Cẩn thận với kéo, giữ bàn sạch | Ném giấy vụn | Cắt vào tay | Dán lên tóc bạn
+Trang trí đồ vật giúp đồ vật thế nào? | Đẹp hơn | Xấu hơn | Hỏng đi | Không thay đổi
+Em có thể trang trí chiếc mũ giấy bằng gì? | Hoa văn, màu sắc | Bùn đất | Nước bẩn | Mực đổ tung tóe
+Sản phẩm mĩ thuật của em cần được làm gì? | Trưng bày, giữ gìn | Vò nát | Vứt đi | Xé bỏ
+Khi xem tranh của bạn, em nên làm gì? | Nhận xét nhẹ nhàng, khen điểm đẹp | Chê bai | Xé tranh | Vẽ bậy lên
+Mặt nạ con vật có thể làm từ vật liệu gì? | Giấy bìa, đĩa giấy | Sắt | Kính | Đá
+Đồ chơi tự làm từ vật liệu tái chế giúp gì? | Tiết kiệm, bảo vệ môi trường | Lãng phí | Gây ô nhiễm | Không có ích
+Hoa văn trang trí thường được sắp xếp thế nào? | Lặp lại, xen kẽ hài hòa | Lộn xộn | Chồng chéo khó nhìn | Không có trật tự

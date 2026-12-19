@@ -1,0 +1,25 @@
+# lop=2 mon=toan
+## Chủ đề 1: Ôn tập và bổ sung
+@gen g2_on_tap 16
+## Chủ đề 2: Phép cộng, phép trừ trong phạm vi 20
+@gen g2_cong_tru_20 16
+## Chủ đề 3: Làm quen với khối lượng, dung tích
+@gen g2_khoi_luong 15
+## Chủ đề 4: Phép cộng, phép trừ (có nhớ) trong phạm vi 100
+@gen g2_cong_tru_100 16
+## Chủ đề 5: Làm quen với hình phẳng
+@gen g2_hinh_phang 15
+## Chủ đề 6: Ngày - giờ, giờ - phút, ngày - tháng
+@gen g2_thoi_gian 15
+## Chủ đề 8: Phép nhân, phép chia
+@gen g2_nhan_chia 16
+## Chủ đề 9: Làm quen với hình khối
+@gen g2_hinh_khoi 15
+## Chủ đề 10: Các số trong phạm vi 1000
+@gen g2_so_1000 16
+## Chủ đề 11: Độ dài và đơn vị đo độ dài. Tiền Việt Nam
+@gen g2_do_dai_tien 15
+## Chủ đề 12: Phép cộng, phép trừ trong phạm vi 1000
+@gen g2_cong_tru_1000 16
+## Chủ đề 13: Làm quen với yếu tố thống kê, xác suất
+@gen g2_thong_ke 15

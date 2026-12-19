@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#2a1f63">
+  <title>Rune Quiz Arena</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #2a1f63;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #fff; }
+    #unity-canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; background: #2a1f63; outline: none;
+      touch-action: none; }
+    #loading { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 18px; background: linear-gradient(rgba(30,14,80,.55), rgba(30,14,80,.72)), url(bg.jpg) center / cover no-repeat, #2a1f63; z-index: 2; text-align: center; padding: 16px; }
+    #logo { width: min(520px, 70vw); max-height: 42vh; object-fit: contain; filter: drop-shadow(0 8px 18px rgba(10,4,40,.6));
+      animation: breath 3.2s ease-in-out infinite; }
+    @keyframes breath { 50% { transform: scale(1.02); } }
+    #loading h1 { margin: 0; font-size: clamp(28px, 6vw, 54px); color: #ffd54d; text-shadow: 0 4px 0 #1a1340; letter-spacing: 1px; }
+    #loading p { margin: 0; color: #d9d6ff; font-size: clamp(14px, 3.2vw, 18px); }
+    #bar { width: min(420px, 80vw); height: 22px; border-radius: 999px; background: #1a1340; border: 3px solid #ffd54d; overflow: hidden; }
+    #fill { height: 100%; width: 0%; background: linear-gradient(90deg, #ffd54d, #ffb23d); transition: width .2s; }
+    #pct { font-weight: 800; color: #ffd54d; }
+    #err { display: none; max-width: 560px; background: #7a1f2b; border-radius: 16px; padding: 14px 18px; }
+    #rotate { display: none; position: fixed; inset: 0; z-index: 3; background: #2a1f63; align-items: center; justify-content: center;
+      flex-direction: column; gap: 12px; text-align: center; padding: 24px; font-size: 20px; }
+    #rotate b { color: #ffd54d; font-size: 26px; }
+    #fs { position: fixed; right: 10px; bottom: 10px; z-index: 1; display: none; border: 0; border-radius: 999px; padding: 10px 16px;
+      background: rgba(255, 213, 77, .92); color: #3a2370; font-weight: 800; font-size: 15px; }
+    @media (orientation: portrait) and (max-width: 900px) { body.mobile #rotate { display: flex; } }
+  </style>
+</head>
+<body>
+  <canvas id="unity-canvas" tabindex="-1"></canvas>
+  <div id="loading">
+    <img id="logo" src="logo.png" alt="Rune Quiz Arena">
+    <div id="bar"><div id="fill"></div></div>
+    <p><span id="pct">0%</span> · Lần đầu mở cần tải khoảng 100 MB, lần sau nhanh hơn</p>
+    <div id="err"></div>
+  </div>
+  <div id="rotate"><b>Xoay ngang điện thoại</b>Game chơi theo màn hình ngang.</div>
+  <button id="fs">⛶ Toàn màn hình</button>
+  <script>
+    var canvas = document.getElementById("unity-canvas");
+    var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+    if (mobile) document.body.classList.add("mobile");
+
+    function showError(msg) {
+      var e = document.getElementById("err");
+      e.style.display = "block";
+      e.innerHTML = msg;
+    }
+
+    var buildUrl = "Build";
+    var config = {
+      arguments: [],
+      dataUrl: buildUrl + "/{{{ DATA_FILENAME }}}",
+      frameworkUrl: buildUrl + "/{{{ FRAMEWORK_FILENAME }}}",
+      codeUrl: buildUrl + "/{{{ CODE_FILENAME }}}",
+      streamingAssetsUrl: "StreamingAssets",
+      companyName: {{{ JSON.stringify(COMPANY_NAME) }}},
+      productName: {{{ JSON.stringify(PRODUCT_NAME) }}},
+      productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}},
+      autoSyncPersistentDataPath: true,
+      showBanner: function (msg, type) { if (type === "error") showError(msg); else console.warn(msg); },
+    };
+    // Điện thoại: vẽ ở độ phân giải vừa phải cho mượt
+    if (mobile) config.devicePixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+
+    var script = document.createElement("script");
+    script.src = buildUrl + "/{{{ LOADER_FILENAME }}}";
+    script.onload = function () {
+      createUnityInstance(canvas, config, function (p) {
+        var v = Math.round(p * 100);
+        document.getElementById("fill").style.width = v + "%";
+        document.getElementById("pct").textContent = v + "%";
+      }).then(function (instance) {
+        document.getElementById("loading").style.display = "none";
+        var fs = document.getElementById("fs");
+        if (mobile && document.fullscreenEnabled) {
+          fs.style.display = "block";
+          fs.onclick = function () {
+            instance.SetFullscreen(1);
+            if (screen.orientation && screen.orientation.lock) screen.orientation.lock("landscape").catch(function () {});
+            fs.style.display = "none";
+          };
+        }
+      }).catch(function (message) {
+        showError("Không mở được game: " + message + "<br>Thử tải lại trang, hoặc dùng Chrome bản mới.");
+      });
+    };
+    script.onerror = function () { showError("Không tải được game. Kiểm tra mạng rồi tải lại trang."); };
+    document.body.appendChild(script);
+  </script>
+</body>
+</html>

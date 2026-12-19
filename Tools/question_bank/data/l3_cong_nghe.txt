@@ -1,0 +1,33 @@
+# lop=3 mon=cong_nghe
+## Chủ đề 1: Công nghệ và đời sống
+Sản phẩm nào là sản phẩm công nghệ? | Quạt điện | Cây xanh | Con chim | Dòng sông
+Đối tượng nào là đối tượng tự nhiên? | Cây xanh | Ti vi | Đèn học | Xe đạp
+Đèn học có tác dụng gì? | Cung cấp ánh sáng khi học | Làm mát | Phát nhạc | Nấu cơm
+Khi dùng đèn học, em cần chú ý gì? | Không chạm vào bóng đèn khi đang sáng | Chạm tay ướt vào đèn | Để đèn gần nước | Lắc đèn khi đang bật
+Quạt điện có tác dụng gì? | Tạo ra gió làm mát | Chiếu sáng | Phát thanh | Nấu ăn
+Khi dùng quạt điện, em không được làm gì? | Thò tay vào lồng quạt | Bật số nhỏ | Tắt khi không dùng | Đặt quạt chắc chắn
+Máy thu thanh (radio) dùng để làm gì? | Nghe các chương trình phát thanh | Xem phim | Làm mát | Chiếu sáng
+Máy thu hình (ti vi) dùng để làm gì? | Xem các chương trình truyền hình | Nghe điện thoại | Làm mát | Nấu ăn
+Xem ti vi quá gần có hại gì? | Hại mắt | Tốt cho mắt | Không ảnh hưởng | Giúp ngủ ngon
+Khi thấy dây điện của quạt bị hở, em nên làm gì? | Không chạm vào, báo người lớn | Tự sửa | Dùng tay nắm vào | Cắm tiếp
+Sản phẩm công nghệ giúp ích gì cho con người? | Làm cuộc sống tiện nghi hơn | Không có ích | Chỉ gây hại | Làm khó khăn hơn
+Tình huống nào mất an toàn trong gia đình? | Cắm nhiều thiết bị vào một ổ điện | Tắt điện khi ra khỏi phòng | Để bàn là xa tầm tay trẻ | Rút phích bằng cách cầm phích
+Vật liệu nào thường dùng làm cánh quạt? | Nhựa | Giấy ướt | Vải mỏng | Đất sét
+Để tiết kiệm điện khi xem ti vi, em cần làm gì? | Tắt ti vi khi không xem | Bật ti vi cả đêm | Bật âm lượng to | Để ti vi chế độ chờ suốt ngày
+Bộ phận nào của đèn học phát ra ánh sáng? | Bóng đèn | Thân đèn | Đế đèn | Dây điện
+## Chủ đề 2: Thủ công kĩ thuật
+Dụng cụ nào dùng để cắt giấy? | Kéo | Thước | Bút chì | Hồ dán
+Hồ dán dùng để làm gì? | Dán các chi tiết giấy với nhau | Cắt giấy | Đo độ dài | Tô màu
+Khi dùng kéo, em cần chú ý gì? | Cầm kéo đúng cách, không chĩa mũi kéo vào bạn | Vung kéo nghịch | Ném kéo cho bạn | Dùng kéo cắt tóc bạn
+Vật liệu thường dùng để làm đồ dùng học tập thủ công là gì? | Giấy, bìa màu | Sắt thép | Bê tông | Thủy tinh
+Làm thước kẻ bằng bìa cần những dụng cụ gì? | Bìa, thước, bút chì, kéo | Búa, đinh | Kìm, dây điện | Cưa, gỗ
+Biển báo giao thông hình tròn, viền đỏ thường là biển gì? | Biển báo cấm | Biển chỉ dẫn | Biển nguy hiểm | Biển hiệu lệnh xanh
+Biển báo hình tam giác, viền đỏ là biển gì? | Biển báo nguy hiểm | Biển cấm | Biển chỉ dẫn | Biển hiệu lệnh
+Làm mô hình biển báo giao thông giúp em điều gì? | Hiểu luật giao thông, khéo tay hơn | Không có ích | Lãng phí giấy | Gây nguy hiểm
+Trước khi cắt, em cần làm gì? | Đo và kẻ đường cắt | Cắt luôn không cần kẻ | Dán trước rồi cắt | Tô màu trước
+Sau khi làm thủ công xong, em cần làm gì? | Thu dọn giấy vụn, cất dụng cụ | Để bừa bãi | Vứt giấy ra sàn | Để kéo trên ghế
+Đồ chơi đơn giản em có thể tự làm là gì? | Chong chóng giấy | Ô tô điện | Máy bay thật | Ti vi
+Khi dùng hồ dán, em cần chú ý gì? | Bôi vừa đủ, không để dính vào mắt, miệng | Bôi thật nhiều | Nếm thử hồ | Bôi lên mặt
+Để làm ống đựng bút, em có thể dùng vật liệu nào? | Lõi giấy, hộp bìa cũ | Kính vỡ | Dao | Đinh nhọn
+Sản phẩm thủ công đẹp cần có đặc điểm gì? | Cân đối, chắc chắn, gọn gàng | Lem nhem | Rách nát | Lệch lạc
+Tái sử dụng vật liệu cũ để làm đồ chơi có lợi gì? | Tiết kiệm, bảo vệ môi trường | Lãng phí | Gây ô nhiễm | Không có lợi

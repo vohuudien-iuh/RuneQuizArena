@@ -1,0 +1,72 @@
+# lop=4 mon=tin_hoc
+## Chủ đề A: Máy tính và em
+Phần cứng máy tính là gì? | Các bộ phận có thể nhìn thấy, chạm vào được | Các chương trình chạy trên máy | Trang web | Trò chơi trên mạng
+Phần mềm máy tính là gì? | Các chương trình giúp máy tính hoạt động, làm việc | Bàn phím, chuột | Màn hình | Dây điện
+Bộ phận nào là phần cứng? | Bàn phím | Phần mềm soạn thảo | Trình duyệt web | Trò chơi
+Phần mềm nào dùng để soạn thảo văn bản? | Microsoft Word | Paint | Google Chrome | Calculator
+Không có phần mềm, máy tính có làm việc được không? | Không | Có | Chỉ làm được một nửa | Chỉ chạy được ban ngày
+Thao tác nào có thể làm hỏng máy tính? | Đổ nước lên bàn phím | Tắt máy đúng cách | Lau bụi màn hình nhẹ nhàng | Dùng máy đúng giờ
+Gõ bàn phím bằng mười ngón giúp gì? | Gõ nhanh, chính xác hơn | Chậm hơn | Mỏi tay hơn | Không có ích
+Ngón tay nào phụ trách phím cách (Space)? | Ngón cái | Ngón trỏ | Ngón út | Ngón giữa
+Đặt tay đúng trên hàng phím cơ sở, ngón trỏ trái đặt ở phím nào? | F | J | A | ;
+Đặt tay đúng, ngón trỏ phải đặt ở phím nào? | J | F | K | L
+Máy tính bị treo, em nên làm gì? | Báo người lớn hoặc thầy cô | Đập vào màn hình | Rút điện ngay | Nhấn liên tục mọi phím
+## Chủ đề B: Mạng máy tính và Internet
+Thông tin trên Internet có thể ở dạng nào? | Văn bản, hình ảnh, âm thanh, video | Chỉ văn bản | Chỉ hình ảnh | Chỉ âm thanh
+Siêu liên kết (link) trên trang web dùng để làm gì? | Chuyển đến trang hoặc nội dung khác | Xóa trang web | Tắt máy | In trang
+Khi di chuột lên siêu liên kết, con trỏ thường đổi thành hình gì? | Bàn tay | Mũi tên ngang | Đồng hồ cát | Dấu cộng
+Thông tin nào trên Internet là đáng tin cậy hơn? | Thông tin từ trang chính thống của cơ quan, trường học | Tin đồn trên mạng xã hội | Quảng cáo lạ | Tin nhắn người lạ
+Tải phần mềm lạ từ Internet có thể gây nguy cơ gì? | Nhiễm vi-rút, mất dữ liệu | Máy nhanh hơn | Màn hình đẹp hơn | Không có nguy cơ
+Sử dụng Internet quá nhiều có hại gì? | Ảnh hưởng sức khỏe, học tập | Học giỏi hơn | Khỏe mạnh hơn | Không có hại
+Nút "Quay lại" (Back) trên trình duyệt dùng để làm gì? | Trở về trang trước | Đóng trình duyệt | Tải lại trang | Xóa lịch sử
+Để mở trang web trong thẻ mới, em có thể làm gì? | Nháy chuột phải vào liên kết, chọn mở trong thẻ mới | Tắt máy | Xóa liên kết | Nhấn phím Space
+Nội dung nào không phù hợp với học sinh? | Nội dung bạo lực, xấu | Bài giảng học tập | Truyện thiếu nhi | Video khoa học
+Khi tìm được thông tin hữu ích, em có thể làm gì? | Lưu lại hoặc ghi chép | Xóa ngay | Bỏ qua | Báo là sai
+Thông tin trên Internet có thể sai không? | Có | Không bao giờ | Chỉ khi máy hỏng | Chỉ ban đêm
+## Chủ đề C: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin
+Máy tìm kiếm phổ biến là gì? | Google | Microsoft Word | Paint | Excel
+Từ khóa tìm kiếm là gì? | Từ ngữ em gõ để tìm thông tin | Mật khẩu | Tên máy tính | Địa chỉ nhà
+Muốn tìm thông tin về "loài voi", từ khóa phù hợp là gì? | loài voi | con mèo | trời mưa | toán học
+Từ khóa càng cụ thể thì kết quả thế nào? | Càng sát với điều cần tìm | Càng sai | Càng ít liên quan | Không thay đổi
+Để sao chép tệp, em dùng tổ hợp phím nào? | Ctrl + C | Ctrl + V | Ctrl + X | Ctrl + Z
+Để dán tệp đã sao chép, em dùng tổ hợp phím nào? | Ctrl + V | Ctrl + C | Ctrl + S | Ctrl + A
+Để di chuyển tệp sang thư mục khác, em có thể dùng lệnh nào? | Cắt (Cut) rồi Dán (Paste) | Xóa (Delete) | Đổi tên | Sao chép rồi xóa máy
+Đổi tên tệp, em nháy chuột phải vào tệp và chọn gì? | Rename | Delete | Open | Print
+Xóa tệp xong, tệp đó được đưa vào đâu? | Thùng rác | Bàn phím | Màn hình nền | Máy in
+Để chọn tất cả các tệp trong thư mục, dùng tổ hợp phím nào? | Ctrl + A | Ctrl + S | Ctrl + P | Ctrl + N
+Kết quả tìm kiếm thường hiện dưới dạng gì? | Danh sách các trang web liên quan | Một bức tranh | Một bài hát | Một tệp nén
+## Chủ đề D: Đạo đức, pháp luật và văn hóa trong môi trường số
+Bản quyền là gì? | Quyền của tác giả đối với sản phẩm mình làm ra | Quyền xem miễn phí mọi thứ | Quyền sao chép tùy ý | Quyền xóa của người khác
+Sử dụng phần mềm không có bản quyền là việc làm thế nào? | Vi phạm bản quyền | Đúng luật | Tiết kiệm hợp pháp | Được khuyến khích
+Lấy bài làm của bạn nộp và ghi tên mình là việc làm thế nào? | Sai, không trung thực | Đúng | Thông minh | Bình thường
+Khi dùng hình ảnh của người khác trong bài, em nên làm gì? | Ghi rõ nguồn, tác giả | Ghi tên mình | Không ghi gì | Sửa ảnh rồi nhận là của mình
+Phần mềm miễn phí có được sao chép bán lại không? | Không, nếu không được phép | Có, tùy ý | Có, nếu đổi tên | Có, nếu bán rẻ
+Tôn trọng bản quyền thể hiện điều gì? | Tôn trọng công sức của tác giả | Sự lười biếng | Sự hà tiện | Không có ý nghĩa
+Chia sẻ phim lậu trên mạng là việc làm thế nào? | Vi phạm bản quyền | Đúng | Tốt | Được khen
+Bình luận xúc phạm người khác trên mạng là việc làm thế nào? | Sai, thiếu văn hóa | Đúng | Vui | Bình thường
+Em nên làm gì khi thấy bạn bị chê bai trên mạng? | Không hùa theo, báo người lớn | Chê theo | Chia sẻ thêm | Cười
+Tác phẩm em tự vẽ có bản quyền thuộc về ai? | Về em | Về người xem | Về máy tính | Không của ai
+## Chủ đề E: Ứng dụng tin học
+Để căn giữa đoạn văn bản, em chọn nút nào? | Center (Căn giữa) | Bold | Italic | Underline
+Nút B (Bold) dùng để làm gì? | In đậm chữ | In nghiêng chữ | Gạch chân chữ | Đổi màu chữ
+Nút I (Italic) dùng để làm gì? | In nghiêng chữ | In đậm chữ | Gạch chân chữ | Căn lề
+Nút U (Underline) dùng để làm gì? | Gạch chân chữ | In đậm | In nghiêng | Xóa chữ
+Để chèn hình ảnh vào văn bản, em chọn thẻ nào? | Insert | Home | View | File
+Trong phần mềm trình chiếu, hiệu ứng chuyển trang dùng để làm gì? | Tạo hiệu ứng khi chuyển giữa các trang | Xóa trang | Lưu bài | In bài
+Để trình chiếu từ trang đầu, em nhấn phím nào? | F5 | F1 | Esc | Enter
+Để thoát chế độ trình chiếu, em nhấn phím nào? | Esc | F5 | Space | Shift
+Phần mềm Scratch dùng để làm gì? | Lập trình bằng cách kéo thả khối lệnh | Soạn văn bản | Vẽ bản đồ | Nghe nhạc
+Để thay đổi cỡ chữ, em dùng công cụ nào? | Font Size | Font Color | Bold | Center
+Để thay đổi màu chữ, em dùng công cụ nào? | Font Color | Font Size | Underline | Italic
+## Chủ đề F: Giải quyết vấn đề với sự trợ giúp của máy tính
+Trong Scratch, nhân vật được gọi là gì? | Sprite | Stage | Script | Block
+Trong Scratch, khối lệnh "move 10 steps" làm gì? | Di chuyển nhân vật 10 bước | Xoay nhân vật | Nói xin chào | Dừng chương trình
+Khối lệnh "when green flag clicked" có tác dụng gì? | Bắt đầu chương trình khi nháy lá cờ xanh | Dừng chương trình | Đổi nền | Xóa nhân vật
+Sân khấu trong Scratch gọi là gì? | Stage | Sprite | Costume | Sound
+Khối lệnh "say Hello! for 2 seconds" làm gì? | Nhân vật nói "Hello!" trong 2 giây | Nhân vật di chuyển 2 bước | Nhân vật biến mất | Phát nhạc
+Khối lệnh "repeat 10" có tác dụng gì? | Lặp lại các lệnh bên trong 10 lần | Chạy 10 giây | Di chuyển 10 bước | Dừng 10 giây
+Khối lệnh "turn 90 degrees" làm gì? | Xoay nhân vật 90 độ | Di chuyển 90 bước | Đợi 90 giây | Phóng to 90%
+Khối lệnh nào dùng để dừng chương trình? | stop all | move 10 steps | say Hello | turn 15 degrees
+Để nhân vật đi theo hình vuông, cần lặp "đi rồi xoay 90 độ" mấy lần? | 4 lần | 3 lần | 5 lần | 2 lần
+Chương trình máy tính là gì? | Dãy lệnh để máy tính thực hiện | Một trò chơi bất kì | Một bức tranh | Bàn phím
+Muốn nhân vật đổi trang phục, em dùng khối lệnh nhóm nào? | Looks (Hiển thị) | Motion (Chuyển động) | Sound (Âm thanh) | Events (Sự kiện)

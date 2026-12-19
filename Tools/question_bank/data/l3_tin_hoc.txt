@@ -1,0 +1,73 @@
+# lop=3 mon=tin_hoc
+## Chủ đề A: Máy tính và em
+Bộ phận nào của máy tính dùng để hiển thị hình ảnh? | Màn hình | Bàn phím | Chuột | Thân máy
+Bộ phận nào dùng để gõ chữ vào máy tính? | Bàn phím | Màn hình | Loa | Máy in
+Chuột máy tính dùng để làm gì? | Di chuyển con trỏ, chọn, nháy chuột | Hiển thị hình ảnh | Phát ra âm thanh | In tài liệu
+Thân máy tính chứa bộ phận quan trọng nào? | Bộ xử lí (CPU) | Bàn phím | Màn hình | Loa
+Khi ngồi dùng máy tính, mắt nên cách màn hình khoảng bao nhiêu? | 50 – 80 cm | 5 cm | 10 cm | 3 m
+Hàng phím nào là hàng phím cơ sở? | Hàng có phím F và J | Hàng phím số | Hàng phím dưới cùng | Hàng phím chức năng F1–F12
+Hai phím có gờ nổi trên bàn phím là phím nào? | F và J | A và S | Q và P | Z và M
+Thao tác "nháy đúp chuột" là gì? | Nhấn nhanh hai lần nút trái chuột | Nhấn một lần nút phải | Giữ nút trái và kéo | Lăn bánh xe chuột
+Thông tin dạng nào em có thể nghe được? | Âm thanh | Hình ảnh | Chữ viết | Con số in trên giấy
+Máy tính giúp em làm gì? | Học tập, giải trí, liên lạc | Nấu cơm | Giặt quần áo | Quét nhà
+Tắt máy tính đúng cách là gì? | Chọn Start rồi chọn Shut down | Rút phích điện ngay | Tắt màn hình là xong | Đập vào máy
+Ngồi dùng máy tính quá lâu có hại gì? | Mỏi mắt, đau lưng | Khỏe mạnh hơn | Mắt sáng hơn | Không có hại
+## Chủ đề B: Mạng máy tính và Internet
+Internet giúp em làm gì? | Tìm kiếm thông tin, học trực tuyến | Nấu ăn | Trồng cây | Lái xe
+Trang web là gì? | Trang thông tin trên Internet | Một quyển sách giấy | Một tờ báo in | Một bức tranh vẽ tay
+Phần mềm dùng để xem trang web gọi là gì? | Trình duyệt web | Phần mềm soạn thảo | Phần mềm vẽ | Trò chơi
+Trình duyệt web nào phổ biến? | Google Chrome | Microsoft Paint | Notepad | Calculator
+Khi dùng Internet, em cần làm gì? | Xin phép và có người lớn hướng dẫn | Tự vào mọi trang | Nói chuyện với người lạ | Tải mọi tệp về máy
+Thông tin nào không nên chia sẻ trên mạng? | Địa chỉ nhà, số điện thoại | Bài hát yêu thích | Tên môn học thích | Màu sắc yêu thích
+Khi thấy trang web có nội dung xấu, em nên làm gì? | Tắt đi và báo người lớn | Xem tiếp | Gửi cho bạn | Lưu lại
+Mạng máy tính là gì? | Các máy tính được kết nối với nhau | Một máy tính duy nhất | Cái lưới bắt cá | Dây điện
+Internet có phải lúc nào cũng đúng không? | Không, cần kiểm tra lại thông tin | Có, luôn đúng | Chỉ sai vào buổi tối | Luôn sai
+Để vào một trang web, em gõ địa chỉ vào đâu? | Thanh địa chỉ của trình duyệt | Bàn phím số | Màn hình nền | Thùng rác
+Khi có người lạ trên mạng hẹn gặp, em nên làm gì? | Không đồng ý, báo bố mẹ | Đồng ý ngay | Đi gặp một mình | Gửi địa chỉ nhà
+## Chủ đề C: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin
+Sắp xếp đồ vật theo nhóm giúp gì? | Dễ tìm kiếm | Khó tìm hơn | Mất thời gian | Không có ích
+Sơ đồ hình cây dùng để làm gì? | Thể hiện sự phân nhóm, sắp xếp | Vẽ cây xanh | Trang trí | Tính toán
+Thư mục trong máy tính dùng để làm gì? | Chứa và sắp xếp các tệp | Phát nhạc | Vẽ tranh | Tắt máy
+Tệp tin là gì? | Nơi lưu trữ thông tin trên máy tính | Bàn phím | Màn hình | Con chuột
+Muốn tìm từ trong từ điển nhanh, ta dựa vào đâu? | Thứ tự bảng chữ cái | Màu sắc trang sách | Số trang ngẫu nhiên | Hình vẽ
+Sắp xếp sách trên giá theo môn học là cách gì? | Phân loại theo nhóm | Để lung tung | Xếp theo màu | Không sắp xếp
+Đặt tên thư mục thế nào cho dễ tìm? | Ngắn gọn, đúng nội dung | Đặt tên lung tung | Không đặt tên | Đặt tên thật dài khó nhớ
+Để tạo thư mục mới, em có thể nháy chuột phải và chọn gì? | New → Folder | Delete | Copy | Shut down
+Thông tin được lưu trữ trên máy tính có thể là gì? | Văn bản, hình ảnh, âm thanh | Chỉ chữ viết | Chỉ con số | Không lưu được gì
+Xóa nhầm tệp, em có thể tìm lại ở đâu? | Thùng rác (Recycle Bin) | Màn hình | Bàn phím | Loa
+Trong sơ đồ hình cây, thư mục lớn chứa các thư mục nhỏ gọi là gì? | Thư mục mẹ | Thư mục con | Tệp tin | Biểu tượng
+## Chủ đề D: Đạo đức, pháp luật và văn hóa trong môi trường số
+Thông tin cá nhân gồm những gì? | Họ tên, địa chỉ, số điện thoại, ảnh | Môn học yêu thích chung | Thời tiết | Tên bài hát
+Vì sao cần bảo vệ thông tin cá nhân? | Tránh bị kẻ xấu lợi dụng | Để khoe với bạn | Không cần bảo vệ | Để được nổi tiếng
+Mật khẩu nên được giữ thế nào? | Giữ bí mật, không cho người lạ biết | Đăng lên mạng | Dán lên màn hình | Nói cho mọi người
+Dùng máy tính của bạn khi chưa được phép là việc làm thế nào? | Không đúng | Đúng | Vui | Bình thường
+Xem trộm tin nhắn của người khác là việc làm thế nào? | Sai, không tôn trọng người khác | Đúng | Thú vị | Không sao
+Khi nhận tin nhắn đe dọa trên mạng, em nên làm gì? | Báo ngay cho bố mẹ, thầy cô | Trả lời lại đe dọa | Giấu kín | Xóa máy tính
+Sử dụng máy tính đúng giờ quy định thể hiện điều gì? | Biết tự quản lí thời gian, bảo vệ sức khỏe | Lười biếng | Ham chơi | Không cần thiết
+Nói lời lịch sự khi nhắn tin là thể hiện điều gì? | Văn hóa ứng xử trên mạng | Không cần thiết | Mất thời gian | Yếu đuối
+Thông tin nào có thể chia sẻ với bạn bè? | Bài học hay, câu chuyện vui lành mạnh | Mật khẩu | Địa chỉ nhà | Ảnh giấy tờ của bố mẹ
+Khi máy tính hiện quảng cáo lạ đòi nhập thông tin, em nên làm gì? | Không nhập, báo người lớn | Nhập ngay | Gửi cho bạn | Nhấn mọi nút
+## Chủ đề E: Ứng dụng tin học
+Phần mềm trình chiếu dùng để làm gì? | Tạo bài thuyết trình | Nấu ăn | Lái xe | Gọi điện
+Trang trình chiếu đầu tiên thường là gì? | Trang tiêu đề | Trang kết thúc | Trang trống | Trang hình ảnh
+Phím nào dùng để xóa kí tự bên trái con trỏ? | Backspace | Enter | Shift | Space
+Phím Enter dùng để làm gì khi soạn thảo? | Xuống dòng | Xóa chữ | Viết hoa | Cách chữ
+Phím Space (phím cách) dùng để làm gì? | Tạo khoảng cách giữa các chữ | Xuống dòng | Xóa chữ | Lưu bài
+Để viết chữ hoa, em giữ phím nào kèm phím chữ? | Shift | Ctrl | Alt | Tab
+Phần mềm luyện gõ phím giúp em điều gì? | Gõ phím nhanh, đúng ngón | Vẽ tranh | Nghe nhạc | Tính toán
+Để lưu bài trình chiếu, em có thể dùng tổ hợp phím nào? | Ctrl + S | Ctrl + P | Alt + F4 | Ctrl + Z
+Phần mềm vẽ giúp em làm gì? | Vẽ, tô màu tranh trên máy tính | Gõ văn bản dài | Tìm kiếm thông tin | Gửi thư
+Phần mềm học tập có ích gì? | Giúp học vui, hiểu bài hơn | Gây mất tập trung | Không có ích | Làm hỏng máy
+Tổ hợp phím Ctrl + Z dùng để làm gì? | Hủy thao tác vừa làm | Lưu tệp | In tài liệu | Tắt máy
+## Chủ đề F: Giải quyết vấn đề với sự trợ giúp của máy tính
+Thực hiện công việc theo các bước giúp gì? | Làm việc đúng thứ tự, hiệu quả | Rối hơn | Chậm hơn | Không có ích
+Các bước đánh răng đúng thứ tự là gì? | Lấy kem → chải răng → súc miệng | Súc miệng → lấy kem → cất bàn chải trước | Chải răng → lấy kem | Không cần thứ tự
+Khi rửa tay, bước đầu tiên là gì? | Làm ướt tay bằng nước | Lau khô tay | Xoa xà phòng khi tay khô | Đi ăn
+Công việc có thể chia thành các việc nhỏ hơn không? | Có | Không | Chỉ việc lớn | Chỉ việc nhà
+Trong thuật toán, thứ tự các bước có quan trọng không? | Có, rất quan trọng | Không quan trọng | Tùy hứng | Không cần bước
+Để pha nước chanh, bước nào làm sau cùng? | Khuấy đều và thưởng thức | Vắt chanh | Rót nước | Cho đường
+Nếu trời mưa thì em mang ô. Đây là cấu trúc gì? | Rẽ nhánh (nếu… thì…) | Lặp | Tuần tự đơn giản | Không có cấu trúc
+Lặp lại một việc nhiều lần gọi là cấu trúc gì? | Lặp | Rẽ nhánh | Tuần tự | Dừng
+Máy tính giúp giải quyết vấn đề khi nào? | Khi được hướng dẫn bằng các bước rõ ràng | Tự biết mọi thứ | Không bao giờ | Khi bị tắt
+Để đi từ nhà đến trường, em cần xác định gì trước? | Đường đi và các bước di chuyển | Màu áo | Tên bạn | Món ăn sáng
+Khi làm bài tập, em nên làm gì đầu tiên? | Đọc kĩ đề bài | Viết đáp án ngay | Đoán bừa | Chép bài bạn

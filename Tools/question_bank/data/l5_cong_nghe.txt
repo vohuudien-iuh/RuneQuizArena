@@ -1,0 +1,33 @@
+# lop=5 mon=cong_nghe
+## Chủ đề 1: Công nghệ và đời sống
+Công nghệ có vai trò gì trong đời sống? | Giúp cuộc sống tiện nghi, năng suất lao động cao | Không có vai trò | Chỉ gây ô nhiễm | Làm con người lười
+Mặt trái của công nghệ có thể là gì? | Ô nhiễm môi trường, nghiện thiết bị | Cuộc sống tiện nghi | Liên lạc nhanh | Học tập dễ hơn
+Nhà sáng chế là gì? | Người tạo ra sản phẩm, giải pháp mới | Người bán hàng | Người sửa xe | Người vận chuyển
+Ai là người phát minh ra bóng đèn điện được nhiều người biết đến? | Thomas Edison | Isaac Newton | Albert Einstein | Galileo
+Sản phẩm mới được tạo ra qua quá trình gì? | Thiết kế | Bán hàng | Vận chuyển | Quảng cáo
+Bước đầu tiên của thiết kế sản phẩm là gì? | Xác định nhu cầu, ý tưởng | Bán sản phẩm | Đóng gói | Quảng cáo
+Bản vẽ phác thảo sản phẩm dùng để làm gì? | Thể hiện hình dáng, kích thước dự kiến | Trang trí | Thay thế sản phẩm | Không có ích
+Điện thoại di động giúp con người làm gì? | Liên lạc, học tập, tra cứu | Chỉ chơi trò chơi | Nấu ăn | Giặt đồ
+Sử dụng điện thoại an toàn cần chú ý gì? | Không dùng khi đang sạc, không dùng quá lâu | Dùng khi đang tắm | Vừa đi đường vừa nhắn tin | Dùng suốt đêm
+Số điện thoại khẩn cấp gọi cấp cứu là số nào? | 115 | 113 | 114 | 111
+Tủ lạnh dùng để làm gì? | Bảo quản thực phẩm ở nhiệt độ thấp | Nấu chín thức ăn | Giặt quần áo | Sấy tóc
+Ngăn đá tủ lạnh thường để thực phẩm nào? | Thịt, cá cần bảo quản lâu | Rau xanh | Trứng | Hoa quả tươi ăn ngay
+Để tủ lạnh tiết kiệm điện, em cần làm gì? | Đóng kín cửa, không mở quá lâu | Mở cửa liên tục | Cho thức ăn nóng vào ngay | Để cửa hé
+Thức ăn chín và sống trong tủ lạnh nên để thế nào? | Để riêng, có hộp đậy kín | Để chung không đậy | Để lẫn lộn | Không cần để ý
+Bộ phận nào của tủ lạnh phát ra ánh sáng khi mở cửa? | Đèn trong tủ | Ngăn đá | Khay đá | Gioăng cửa
+## Chủ đề 2: Thủ công kĩ thuật
+Mô hình xe điện chạy bằng pin có bộ phận tạo chuyển động là gì? | Động cơ điện | Cánh buồm | Bàn đạp | Lò xo cót
+Nguồn điện của mô hình xe điện là gì? | Pin | Than đá | Gió | Nước
+Công tắc trong mô hình xe điện dùng để làm gì? | Bật, tắt mạch điện | Làm xe nặng hơn | Làm đẹp | Không có tác dụng
+Pin mặt trời biến đổi năng lượng gì thành điện? | Năng lượng ánh sáng mặt trời | Năng lượng gió | Năng lượng nước | Năng lượng than
+Mô hình điện mặt trời hoạt động tốt nhất khi nào? | Có nhiều ánh nắng | Trời tối | Trong tủ kín | Ban đêm
+Năng lượng mặt trời có ưu điểm gì? | Sạch, không gây ô nhiễm | Gây khói bụi | Sắp cạn kiệt | Rất độc hại
+Khi lắp mạch điện của mô hình, em cần chú ý gì? | Nối đúng cực dương, cực âm | Nối bừa | Dùng pin bị chảy nước | Nối dây trần chạm nhau
+Pin đã hỏng cần xử lí thế nào? | Thu gom, bỏ đúng nơi quy định | Vứt xuống ao | Đốt đi | Vứt chung rác
+Trước khi lắp ráp, em cần làm gì? | Đọc hướng dẫn, kiểm tra đủ chi tiết | Lắp ngay | Bỏ hướng dẫn | Làm mất chi tiết
+Bánh xe của mô hình xe điện được gắn vào đâu? | Trục xe | Pin | Công tắc | Dây điện
+Mô hình chạy chậm khi pin như thế nào? | Pin yếu | Pin mới | Pin đầy | Không có pin
+Sau khi chơi mô hình xe điện, em nên làm gì? | Tắt công tắc, tháo pin nếu không dùng lâu | Để pin trong xe mãi | Để công tắc bật | Ném xe
+Đánh giá sản phẩm sau khi làm giúp gì? | Biết ưu điểm, hạn chế để cải tiến | Không có ích | Mất thời gian | Làm hỏng sản phẩm
+Mô hình tuabin gió tạo ra điện từ đâu? | Sức gió làm quay cánh quạt | Ánh sáng | Nước nóng | Than đá
+Vật liệu nào dẫn điện, dùng làm dây nối? | Đồng | Nhựa | Gỗ | Cao su

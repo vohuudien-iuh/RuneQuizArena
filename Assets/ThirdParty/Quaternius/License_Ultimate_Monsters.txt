@@ -1,0 +1,12 @@
+Ultimate Monsters Bundle by Quaternius
+License: CC0 1.0 Universal (Public Domain) - https://creativecommons.org/publicdomain/zero/1.0/
+Free to use in any project, even commercially. Attribution not required.
+
+Source (individual models, downloaded 13/11/2026 from poly.pizza, GLB):
+- Demon         https://poly.pizza/m/LnfIziKv4o
+- Mushroom King https://poly.pizza/m/grnFTziU8u
+Bundle page: https://poly.pizza/bundle/Ultimate-Monsters-Bundle-5oyGWAmOB6
+Author site: https://quaternius.com/packs/ultimatemonsters.html
+
+Converted GLB -> FBX with Blender 5.2.2 (removed one stray unparented sphere mesh,
+kept only the Idle, Weapon, Punch, HitReact, Death, Wave animations).
