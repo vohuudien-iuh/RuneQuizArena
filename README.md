@@ -4,9 +4,9 @@
 
 Game nhập vai học tập cho học sinh tiểu học, làm bằng **Unity**. Người chơi trả lời câu hỏi bằng cách **vẽ đáp án** bằng chuột, màn hình cảm ứng hoặc **ngón tay trước camera**, rồi vẽ ấn kí để tung phép đánh boss. AI nhận diện nét vẽ chạy ngay trên máy người chơi.
 
-🎮 **[Chơi thử trên trình duyệt](https://vohuudien.itch.io/rune-math-mage)** · ▶️ **[Xem video demo](https://youtu.be/4jWqSZwKHuo)**
+🎮 **[Chơi thử trên trình duyệt](https://vohuudien-iuh.github.io/RuneQuizArena/)** · ▶️ **[Xem video demo](https://youtu.be/4jWqSZwKHuo)**
 
-> Vào game, bấm **Chơi không cần tài khoản** để chơi ngay. Đăng nhập và phòng học online cần máy chủ riêng nên không mở sẵn trong bản chơi thử.
+> Vào game, bấm **Chơi không cần tài khoản** để chơi ngay (lần đầu tải khoảng 90 MB). Đăng nhập và phòng học online cần máy chủ riêng nên không mở sẵn trong bản chơi thử.
 
 ![Trận đấu](docs/images/tran-dau.jpg)
 
